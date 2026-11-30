@@ -1,3 +1,31 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55709961",
+      "company_raw": "(주)비아이매트릭스",
+      "company_clean": "비아이매트릭스",
+      "title": "[코스닥기업] AX 프로젝트 담당자",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55709961&location=ts&searchType=search&paid_fl=n&search_uuid=468d0f4a-7051-4031-9f7f-a5b709689931",
+      "deadline": "진행예정"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55692630",
+      "company_raw": "(주)비상교육",
+      "company_clean": "비상교육",
+      "title": "비상교육 개발직무 인재 영입",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692630&location=ts&searchType=search&paid_fl=n&search_uuid=0a5791f3-fd25-4372-b01d-b302a374cc71",
+      "deadline": "~ 12/09(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50459568",
+      "company_raw": "리드커리어㈜",
+      "company_clean": "리드커리어㈜",
+      "title": "[SM C&C/서울숲] 헤이폴 서비스 운영 (QA) 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459568?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/31(목)"
+    }
+  ]
 }
