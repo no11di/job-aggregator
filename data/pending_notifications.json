@@ -1,3 +1,346 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55715060",
+      "company_raw": "(주)터닝포인트에이치알",
+      "company_clean": "터닝포인트에이치알",
+      "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 AA 경력",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715060&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55715053",
+      "company_raw": "(주)터닝포인트에이치알",
+      "company_clean": "터닝포인트에이치알",
+      "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 TA 경력",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715053&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55715040",
+      "company_raw": "(주)터닝포인트에이치알",
+      "company_clean": "터닝포인트에이치알",
+      "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 DA 경력",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715040&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55715029",
+      "company_raw": "(주)터닝포인트에이치알",
+      "company_clean": "터닝포인트에이치알",
+      "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 사업관리 경력",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715029&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55715013",
+      "company_raw": "(주)터닝포인트에이치알",
+      "company_clean": "터닝포인트에이치알",
+      "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 품질관리 경력",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715013&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55721200",
+      "company_raw": "(주)에이치알비즈코리아",
+      "company_clean": "에이치알비즈코리아",
+      "title": "개발QA 담당/ 모바일 RPG/세계적인 게임사/판교 근무",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55721200&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "~ 12/16(수)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55721039",
+      "company_raw": "(주)모디엠",
+      "company_clean": "모디엠",
+      "title": "(주)모디엠 [남양주/다산동] 개발 내비게이션 SW테스트 채용[QA]",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55721039&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55718776",
+      "company_raw": "(주)글로벌모터서비스",
+      "company_clean": "글로벌모터서비스",
+      "title": "[남양주 / 영어필수] 수입차 신입 Test Engineer 모집",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718776&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55717440",
+      "company_raw": "우리산업(주)",
+      "company_clean": "우리산업",
+      "title": "우리산업(주)  용인연구소 S/W 경력직 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55717440&location=ts&searchType=search&paid_fl=n&search_uuid=8a28f837-e6ac-4ed7-abad-16dcb7a15e0c",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55722739",
+      "company_raw": "(주)메이크인",
+      "company_clean": "메이크인",
+      "title": "[중견기업/식사제공]유명기업 QA 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55722739&location=ts&searchType=search&paid_fl=n&search_uuid=59486ac8-c597-459d-8ff5-c630249c8685",
+      "deadline": "~ 12/16(수)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55707547",
+      "company_raw": "(주)엔젤로보틱스",
+      "company_clean": "엔젤로보틱스",
+      "title": "2026 엔젤로보틱스 각 분야 채용 공고",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55707547&location=ts&searchType=search&paid_fl=n&search_uuid=59486ac8-c597-459d-8ff5-c630249c8685",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55716517",
+      "company_raw": "(주)체스트넛",
+      "company_clean": "체스트넛",
+      "title": "PM, 제안발표, 사업관리, PMO, QA",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55716517&location=ts&searchType=search&paid_fl=n&search_uuid=59486ac8-c597-459d-8ff5-c630249c8685",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55718360",
+      "company_raw": "스페클립스(주)",
+      "company_clean": "스페클립스",
+      "title": "2026년 스페클립스(주) 신입 및 경력 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718360&location=ts&searchType=search&paid_fl=n&search_uuid=b6638053-bac5-4278-ae1c-b083c91a1c9e",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55721228",
+      "company_raw": "(주)에이치알비즈코리아",
+      "company_clean": "에이치알비즈코리아",
+      "title": "FQA 담당/모바일 RPG/세계적인 게임사/판교",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55721228&location=ts&searchType=search&paid_fl=n&search_uuid=b6638053-bac5-4278-ae1c-b083c91a1c9e",
+      "deadline": "~ 12/16(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50461802",
+      "company_raw": "대한상공회의소",
+      "company_clean": "대한상공회의소",
+      "title": "[대한상공회의소] 취업연계 첨단기술 교육생 모집(반도체/AI/응용SW/로봇/스마트제조/IoT)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461802?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50467351",
+      "company_raw": "㈜이동의즐거움",
+      "company_clean": "㈜이동의즐거움",
+      "title": "교통카드 단말기 유지보수관리 경력직 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467351?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/09(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50463085",
+      "company_raw": "㈜피알앤디테크베이",
+      "company_clean": "㈜피알앤디테크베이",
+      "title": "[ 헤이딜러 ] 자동차 진단 팀원 (인천)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463085?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~12/31(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50462646",
+      "company_raw": "㈜피알앤디테크베이",
+      "company_clean": "㈜피알앤디테크베이",
+      "title": "[ 헤이딜러 ] 자동차 정비사 (인천)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462646?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~12/31(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50459743",
+      "company_raw": "㈜비아이매트릭스",
+      "company_clean": "㈜비아이매트릭스",
+      "title": "[코스닥기업] AX 프로젝트 담당자",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459743?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/31(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50465709",
+      "company_raw": "주식회사 라이드플럭스",
+      "company_clean": "라이드플럭스",
+      "title": "[서울 당산] 자율주행 자동차 원격관제요원 (주5일/오후 근무)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50465709?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/30(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50465241",
+      "company_raw": "㈜모디엠",
+      "company_clean": "㈜모디엠",
+      "title": "[QA] (주)모디엠 신규 개발 내비게이션 SW Test 채용(남양주/다산동)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50465241?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50464658",
+      "company_raw": "㈜블루문소프트",
+      "company_clean": "㈜블루문소프트",
+      "title": "[하이서울인증기업] 보안프로그램 기술지원 신입/경력 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464658?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/16(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50461637",
+      "company_raw": "베어로보틱스코리아",
+      "company_clean": "베어로보틱스코리아",
+      "title": "QA Software Engineer",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461637?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/03(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50414611",
+      "company_raw": "㈜엠엘에스",
+      "company_clean": "㈜엠엘에스",
+      "title": "화장품 품질보증Q.A / 품질관리Q.C 신입 및 경력 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50414611?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/17(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50463179",
+      "company_raw": "㈜윈스테크넷",
+      "company_clean": "㈜윈스테크넷",
+      "title": "상시채용(신입) - 해외영업",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463179?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50463173",
+      "company_raw": "㈜윈스테크넷",
+      "company_clean": "㈜윈스테크넷",
+      "title": "상시채용(신입) - 클라우드 영업",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463173?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50463167",
+      "company_raw": "㈜윈스테크넷",
+      "company_clean": "㈜윈스테크넷",
+      "title": "상시채용(신입) - 보안솔루션 영업",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463167?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50463162",
+      "company_raw": "㈜윈스테크넷",
+      "company_clean": "㈜윈스테크넷",
+      "title": "상시채용(신입) - 품질보증",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463162?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50463155",
+      "company_raw": "㈜윈스테크넷",
+      "company_clean": "㈜윈스테크넷",
+      "title": "상시채용(신입) - Linux 기반 OS 개발",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463155?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50463150",
+      "company_raw": "㈜윈스테크넷",
+      "company_clean": "㈜윈스테크넷",
+      "title": "상시채용(신입) - 보안 솔루션 개발",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50463150?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50460677",
+      "company_raw": "㈜자이트솔루션",
+      "company_clean": "㈜자이트솔루션",
+      "title": "증권사 QA 테스트 업무 운영(SM)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50460677?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/01(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50461805",
+      "company_raw": "대한상공회의소",
+      "company_clean": "대한상공회의소",
+      "title": "[대한상공회의소] 취업연계 첨단기술 교육생 모집(반도체/AI/응용SW/로봇/스마트제조/IoT)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461805?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50461809",
+      "company_raw": "대한상공회의소",
+      "company_clean": "대한상공회의소",
+      "title": "[대한상공회의소] 취업연계 첨단기술 교육생 모집(반도체/AI/응용SW/로봇/스마트제조/IoT)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461809?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120574019",
+      "company_raw": "(리페어센터)김포공항/합정역/부평/청라/송도/운서 셔틀",
+      "company_clean": "리페어센터김포공항/합정역/부평/청라/송도/운서 셔틀",
+      "title": "영종도/주5일/전자회로도 판독이해 및 관련 수리 경험자/9to6/셔틀운행",
+      "link": "https://www.albamon.com/jobs/detail/120574019?sc=612",
+      "deadline": "~12/21(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "287516",
+      "company_raw": "슈퍼진",
+      "company_clean": "슈퍼진",
+      "title": "글로벌 캐주얼 게임 QA (계약직)",
+      "link": "https://www.gamejob.co.kr/List_GI/GIB_Read.asp?GI_No=287516&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "remember",
+      "post_id": "358085",
+      "company_raw": "(주)파두",
+      "company_clean": "파두",
+      "title": "[FADU] SSD Project Qual Manager",
+      "link": "https://career.rememberapp.co.kr/job/posting/358085",
+      "deadline": "2026-12-31"
+    },
+    {
+      "platform": "remember",
+      "post_id": "358090",
+      "company_raw": "(주)파두",
+      "company_clean": "파두",
+      "title": "[FADU] SSD Validation Engineer",
+      "link": "https://career.rememberapp.co.kr/job/posting/358090",
+      "deadline": "2026-12-31"
+    },
+    {
+      "platform": "remember",
+      "post_id": "358197",
+      "company_raw": "(주)델타엑스",
+      "company_clean": "델타엑스",
+      "title": "[DeltaX] AI·ESS 품질팀 경력직 채용",
+      "link": "https://career.rememberapp.co.kr/job/posting/358197",
+      "deadline": "2026-12-14"
+    }
+  ]
 }
