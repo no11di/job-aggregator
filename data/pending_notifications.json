@@ -1,13 +1,3 @@
 {
-  "jobs": [
-    {
-      "platform": "saramin",
-      "post_id": "55741168",
-      "company_raw": "삼성물산 (주)",
-      "company_clean": "삼성물산",
-      "title": "[삼성물산 주식회사] 웰니스 플랫폼 현장 엔지니어",
-      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741168&location=ts&searchType=search&paid_fl=n&search_uuid=14baf091-ab1c-4ea4-aa7d-eb0eafb012c6",
-      "deadline": "~ 01/02(토)"
-    }
-  ]
+  "jobs": []
 }
