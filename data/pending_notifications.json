@@ -1,3 +1,13 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55763288",
+      "company_raw": "에이치알포유(주)",
+      "company_clean": "에이치알포유",
+      "title": "[코스피 상장 IT서비스 중견기업] 증권사 IT 품질관리(3~12년)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55763288&location=ts&searchType=search&paid_fl=n&search_uuid=6ab7eba6-c727-446b-856c-85d2bfdb7200",
+      "deadline": "~ 12/11(금)"
+    }
+  ]
 }
