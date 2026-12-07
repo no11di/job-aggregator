@@ -1,22 +1,3 @@
 {
-  "jobs": [
-    {
-      "platform": "saramin",
-      "post_id": "55670301",
-      "company_raw": "프라이빗에이아이(주)",
-      "company_clean": "프라이빗에이아이",
-      "title": "제품 QA 경력자 채용",
-      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55670301&location=ts&searchType=search&paid_fl=n&search_uuid=3bb87be6-54f1-4e96-bfa2-19ce128a2276",
-      "deadline": "~ 01/05(화)"
-    },
-    {
-      "platform": "jumpit",
-      "post_id": "55670301",
-      "company_raw": "프라이빗테크놀로지",
-      "company_clean": "프라이빗테크놀로지",
-      "title": "제품 QA 경력자 채용",
-      "link": "https://www.jumpit.co.kr/position/55670301",
-      "deadline": "2027-01-05"
-    }
-  ]
+  "jobs": []
 }
