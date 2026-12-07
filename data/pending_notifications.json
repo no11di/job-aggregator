@@ -1,3 +1,22 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "remember",
+      "post_id": "359694",
+      "company_raw": "카디오엑스(주)",
+      "company_clean": "카디오엑스",
+      "title": "Forward Deployed Engineer",
+      "link": "https://career.rememberapp.co.kr/job/posting/359694",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "remember",
+      "post_id": "359688",
+      "company_raw": "카디오엑스(주)",
+      "company_clean": "카디오엑스",
+      "title": "Product QA Engineer",
+      "link": "https://career.rememberapp.co.kr/job/posting/359688",
+      "deadline": "상시채용"
+    }
+  ]
 }
