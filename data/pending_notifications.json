@@ -1,3 +1,193 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55786124",
+      "company_raw": "아카라라이프(주)",
+      "company_clean": "아카라라이프",
+      "title": "[아카라라이프] 서버/앱 검증 및 기술지원-QA엔지니어 (1년~5년)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786124&location=ts&searchType=search&paid_fl=n&search_uuid=43ee79e9-5f5b-4001-a291-01099e616555",
+      "deadline": "~ 12/14(월)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55771852",
+      "company_raw": "(주)알트에이",
+      "company_clean": "알트에이",
+      "title": "[(주)알트에이] Edge AI 인프라 구축·운영 엔지니어 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55771852&location=ts&searchType=search&paid_fl=n&search_uuid=43ee79e9-5f5b-4001-a291-01099e616555",
+      "deadline": "채용시"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55781664",
+      "company_raw": "비컴솔루션(주)",
+      "company_clean": "비컴솔루션",
+      "title": "비컴솔루션 SK하이닉스(이천) SQA 운영 부문 모집",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781664&location=ts&searchType=search&paid_fl=n&search_uuid=43ee79e9-5f5b-4001-a291-01099e616555",
+      "deadline": "~ 01/29(금)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55786006",
+      "company_raw": "프라부(주)",
+      "company_clean": "프라부",
+      "title": "[프라부 핀테크] 해외송금 서비스 QA Engineer 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786006&location=ts&searchType=search&paid_fl=n&search_uuid=66c401c6-2feb-4e36-8901-f7d21e46dbb3",
+      "deadline": "~ 01/07(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55785157",
+      "company_raw": "(주)위시켓",
+      "company_clean": "위시켓",
+      "title": "[AIDP] FDE(Forward Deployed Engineer) (2~10년)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55785157&location=ts&searchType=search&paid_fl=n&search_uuid=66c401c6-2feb-4e36-8901-f7d21e46dbb3",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55783880",
+      "company_raw": "(주)스탠다즈앤드컴퍼니즈",
+      "company_clean": "스탠다즈앤드컴퍼니즈",
+      "title": "[스탠다즈앤드컴퍼니즈] CRA 사이버보안 시험·평가·인증 경력",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783880&location=ts&searchType=search&paid_fl=n&search_uuid=66c401c6-2feb-4e36-8901-f7d21e46dbb3",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55783606",
+      "company_raw": "(주)자이닉스",
+      "company_clean": "자이닉스",
+      "title": "[자이닉스] 대학 교육 플랫폼 서비스 기획·PM (AI 활용)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783606&location=ts&searchType=search&paid_fl=n&search_uuid=66c401c6-2feb-4e36-8901-f7d21e46dbb3",
+      "deadline": "~ 01/07(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55781720",
+      "company_raw": "(주)엠에스아이코리아",
+      "company_clean": "엠에스아이코리아",
+      "title": "MSI KOREA - 컴퓨터 부품 FAE/RMA 담당자",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781720&location=ts&searchType=search&paid_fl=n&search_uuid=66c401c6-2feb-4e36-8901-f7d21e46dbb3",
+      "deadline": "~ 02/06(토)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55775145",
+      "company_raw": "(주)엔젤로보틱스",
+      "company_clean": "엔젤로보틱스",
+      "title": "2026 엔젤로보틱스 사업부문Physical AI",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775145&location=ts&searchType=search&paid_fl=n&search_uuid=aa2fd4fa-2cf3-4b1e-897b-d1c5c2273684",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55775419",
+      "company_raw": "엔큐리티(주)",
+      "company_clean": "엔큐리티",
+      "title": "[글로벌 IT·보안] 네트워크·웹보안 엔지니어 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775419&location=ts&searchType=search&paid_fl=n&search_uuid=aa2fd4fa-2cf3-4b1e-897b-d1c5c2273684",
+      "deadline": "~ 12/31(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55787268",
+      "company_raw": "노츠(주)",
+      "company_clean": "노츠",
+      "title": "[노츠] 자동화 테스트 엔지니어 모집",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55787268&location=ts&searchType=search&paid_fl=n&search_uuid=aa2fd4fa-2cf3-4b1e-897b-d1c5c2273684",
+      "deadline": "~ 12/11(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50496530",
+      "company_raw": "㈜이엠디넷",
+      "company_clean": "㈜이엠디넷",
+      "title": "[LG유플러스 마곡] 디바이스 QA 정규직 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50496530?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/08(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50501990",
+      "company_raw": "인트로맨㈜",
+      "company_clean": "인트로맨㈜",
+      "title": "대기업/IT팀 QA기기관리/경력우대/[(주)휴젤/서초역/강남]",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501990?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/07(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50505227",
+      "company_raw": "㈜아데코코리아",
+      "company_clean": "㈜아데코코리아",
+      "title": "[역삼/EA Korea] FC Online 중국 서비스 운영자 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50505227?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/07(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50503189",
+      "company_raw": "㈜솔로몬엠",
+      "company_clean": "㈜솔로몬엠",
+      "title": "내비게이션 모니터링 (야간) 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50503189?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/17(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50504969",
+      "company_raw": "㈜유니베이아이엔씨",
+      "company_clean": "㈜유니베이아이엔씨",
+      "title": "[정규직/계약직] 게임번역(영어/일어) 및 QA 업무 경력직 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504969?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/08(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50504040",
+      "company_raw": "주식회사 스탠다즈앤",
+      "company_clean": "스탠다즈앤",
+      "title": "[스탠다즈앤드컴퍼니즈] CRA 사이버보안 시험·평가·인증 경력",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504040?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50502597",
+      "company_raw": "㈜인피닉",
+      "company_clean": "㈜인피닉",
+      "title": "[마곡] SW 테스트 엔지니어(QA) 신입사원 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50502597?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50505974",
+      "company_raw": "프라부",
+      "company_clean": "프라부",
+      "title": "[프라부 핀테크] 해외송금 서비스 QA Engineer 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50505974?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/08(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50496677",
+      "company_raw": "㈜알트에이",
+      "company_clean": "㈜알트에이",
+      "title": "[(주)알트에이] Edge AI 인프라 구축·운영 엔지니어 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50496677?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~02/04(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120672376",
+      "company_raw": "토스씨엑스㈜",
+      "company_clean": "토스씨엑스㈜",
+      "title": "[토스씨엑스] FDS Manager (뱅크) 채용 중",
+      "link": "https://www.albamon.com/jobs/detail/120672376?sc=612",
+      "deadline": "~12/13(일)"
+    }
+  ]
 }
