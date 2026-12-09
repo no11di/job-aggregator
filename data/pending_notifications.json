@@ -1,3 +1,247 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55793515",
+      "company_raw": "퍼솔코리아(유)",
+      "company_clean": "퍼솔코리아",
+      "title": "[외국계 의료로봇 스타트업] SQA Engineer",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55793515&location=ts&searchType=search&paid_fl=n&search_uuid=c7e93569-11b9-4efb-9e0e-f8a8d2cc1b21",
+      "deadline": "채용시"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55799641",
+      "company_raw": "(주)에이치알글로벌네트워크",
+      "company_clean": "에이치알글로벌네트워크",
+      "title": "sm[중소/보안장비/유지보수/수원시]tec 설치/유지보수 엔지니어",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55799641&location=ts&searchType=search&paid_fl=n&search_uuid=748abd7f-c6a4-44a8-8ed7-b75b79b7a5b0",
+      "deadline": "~ 12/23(수)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55797081",
+      "company_raw": "지멘스에너지(유)",
+      "company_clean": "지멘스에너지",
+      "title": "[외국계 기업] Power Diagnostics Service Engineer",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797081&location=ts&searchType=search&paid_fl=n&search_uuid=748abd7f-c6a4-44a8-8ed7-b75b79b7a5b0",
+      "deadline": "~ 12/29(화)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55796373",
+      "company_raw": "(주)모비소프트",
+      "company_clean": "모비소프트",
+      "title": "[주4.5일근무] CX·서비스 운영 담당자",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55796373&location=ts&searchType=search&paid_fl=n&search_uuid=748abd7f-c6a4-44a8-8ed7-b75b79b7a5b0",
+      "deadline": "~ 01/08(금)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55796015",
+      "company_raw": "(주)비비파트너스",
+      "company_clean": "비비파트너스",
+      "title": "HW 보안 솔루션 전문사에서 아날로그 직접회로 설계 및 검증",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55796015&location=ts&searchType=search&paid_fl=n&search_uuid=748abd7f-c6a4-44a8-8ed7-b75b79b7a5b0",
+      "deadline": "~ 12/24(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55795765",
+      "company_raw": "이브로드캐스팅(주)",
+      "company_clean": "이브로드캐스팅",
+      "title": "3PRO Product Manager 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55795765&location=ts&searchType=search&paid_fl=n&search_uuid=748abd7f-c6a4-44a8-8ed7-b75b79b7a5b0",
+      "deadline": "~ 12/23(수)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55795714",
+      "company_raw": "(주)인피닉",
+      "company_clean": "인피닉",
+      "title": "[가산] SW 테스트 엔지니어 (QA) 신입 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55795714&location=ts&searchType=search&paid_fl=n&search_uuid=748abd7f-c6a4-44a8-8ed7-b75b79b7a5b0",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55798821",
+      "company_raw": "노츠(주)",
+      "company_clean": "노츠",
+      "title": "[노츠] 의료기기 소프트웨어 테스트 엔지니어 모집 (제 2판교)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798821&location=ts&searchType=search&paid_fl=n&search_uuid=7f836baa-51c9-462e-b88e-e26e186cd37d",
+      "deadline": "~ 12/18(금)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55769361",
+      "company_raw": "(주)인터플렉스",
+      "company_clean": "인터플렉스",
+      "title": "[영풍그룹] ㈜인터플렉스 베트남(신공장 증설) 엔지니어 모집",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769361&location=ts&searchType=search&paid_fl=n&search_uuid=7f836baa-51c9-462e-b88e-e26e186cd37d",
+      "deadline": "~ 01/07(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55794444",
+      "company_raw": "(주)알파비트",
+      "company_clean": "알파비트",
+      "title": "기술지원, S/W, 솔루션 정규직 채용(신입/경력)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55794444&location=ts&searchType=search&paid_fl=n&search_uuid=7f836baa-51c9-462e-b88e-e26e186cd37d",
+      "deadline": "~ 02/07(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50498014",
+      "company_raw": "㈜후이즈",
+      "company_clean": "㈜후이즈",
+      "title": "(주) 후이즈 시스템 엔지니어 경력 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498014?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/07(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50514366",
+      "company_raw": "KCC정보통신",
+      "company_clean": "KCC정보통신",
+      "title": "[KCC정보통신] 경력 채용 - 애플리케이션 프레임워크 운영 및 관리(AA)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50514366?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/25(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50511063",
+      "company_raw": "㈜키스템프",
+      "company_clean": "㈜키스템프",
+      "title": "[정규직] 외국계기업 의료기기 QA Specialist 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511063?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/08(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50514152",
+      "company_raw": "㈜드래곤플라이",
+      "company_clean": "㈜드래곤플라이",
+      "title": "[드래곤플라이] 스페셜포스1 QA 담당자 채용 [계약직]",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50514152?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/19(토)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50440431",
+      "company_raw": "도미노피자(청오디피케이)",
+      "company_clean": "도미노피자청오디피케이",
+      "title": "도미노피자 각 부문(자회사 포함) 공개채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440431?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/09(토)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50514393",
+      "company_raw": "㈜유크리에이터",
+      "company_clean": "㈜유크리에이터",
+      "title": "[유크리에이터] AI 캐릭터 채팅 콘텐츠 QA 모집 (재택 · 단기 계약)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50514393?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~12/31(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50512313",
+      "company_raw": "㈜두꺼비세상",
+      "company_clean": "㈜두꺼비세상",
+      "title": "[두꺼비세상] QA 엔지니어 계약직 채용(경력)(정규직 전환 가능)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512313?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50511398",
+      "company_raw": "이브로드캐스팅㈜",
+      "company_clean": "이브로드캐스팅㈜",
+      "title": "3PRO Product Manager 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511398?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/23(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50514015",
+      "company_raw": "지에스비아이㈜",
+      "company_clean": "지에스비아이㈜",
+      "title": "[서울역/대기업] 그룹 차세대 HR시스템 구축 테스트 업무 지원",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50514015?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/18(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50511970",
+      "company_raw": "㈜랜더스시스템",
+      "company_clean": "㈜랜더스시스템",
+      "title": "[랜더스시스템] 사기업 프로젝트 블라인드 테스터 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511970?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/27(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50511304",
+      "company_raw": "㈜인피닉",
+      "company_clean": "㈜인피닉",
+      "title": "[가산] SW 테스트 엔지니어 (QA) 신입 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511304?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50511159",
+      "company_raw": "㈜아이티사람들",
+      "company_clean": "㈜아이티사람들",
+      "title": "[긴급,,,  QA/테스트 초급경력자 - 서울역근처 ]",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511159?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/19(토)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120712395",
+      "company_raw": "(리페어센터)김포공항/합정역/부평/청라/송도/운서 셔틀",
+      "company_clean": "리페어센터김포공항/합정역/부평/청라/송도/운서 셔틀",
+      "title": "영종도/주5일/전자회로도 판독이해 및 관련 수리 경험자/9to6/셔틀운행",
+      "link": "https://www.albamon.com/jobs/detail/120712395?sc=612",
+      "deadline": "~12/29(화)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120705092",
+      "company_raw": "㈜에스이에스",
+      "company_clean": "㈜에스이에스",
+      "title": "[성남/판교] 프린터 품질테스트 업무 채용",
+      "link": "https://www.albamon.com/jobs/detail/120705092?sc=612",
+      "deadline": "~12/16(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120689083",
+      "company_raw": "토스씨엑스㈜",
+      "company_clean": "토스씨엑스㈜",
+      "title": "[토스씨엑스] FDS Manager (토스앱 플랫폼) 채용 중",
+      "link": "https://www.albamon.com/jobs/detail/120689083?sc=612",
+      "deadline": "~12/14(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "287748",
+      "company_raw": "드래곤플라이",
+      "company_clean": "드래곤플라이",
+      "title": "[드래곤플라이] 스페셜포스1 QA 담당자 채용 [계약직]",
+      "link": "https://www.gamejob.co.kr/List_GI/GIB_Read.asp?GI_No=287748&sc=612",
+      "deadline": "~12/19(토)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "287731",
+      "company_raw": "큐게임즈",
+      "company_clean": "큐게임즈",
+      "title": "[(주)큐게임즈]소프트웨어 QA 경력(1년 이상) 1년 계약직 채용",
+      "link": "https://www.gamejob.co.kr/List_GI/GIB_Read.asp?GI_No=287731&sc=612",
+      "deadline": "상시채용"
+    }
+  ]
 }
