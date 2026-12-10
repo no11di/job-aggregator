@@ -1,3 +1,121 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55803808",
+      "company_raw": "(주)프로보티브",
+      "company_clean": "프로보티브",
+      "title": "스태프 엔지니어 (Staff Engineer, AI-first)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55803808&location=ts&searchType=search&paid_fl=n&search_uuid=7974e5e9-dd51-4ba1-b483-113956dac33b",
+      "deadline": "채용시"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50509079",
+      "company_raw": "㈜보콜",
+      "company_clean": "㈜보콜",
+      "title": "영업지원(경력)/자재창고/자재관리/QA/영업사원/품질관리부/약품실 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50509079?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/31(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50518556",
+      "company_raw": "와이즈와이어즈㈜",
+      "company_clean": "와이즈와이어즈㈜",
+      "title": "[와이즈와이어즈] QA/성능 테스트 엔지니어 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518556?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/21(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50519832",
+      "company_raw": "네이버제트",
+      "company_clean": "네이버제트",
+      "title": "1월 전분야 체험형 인턴 - 제페토 라이브 서비스 QA",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50519832?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~12/20(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50519740",
+      "company_raw": "네이버제트",
+      "company_clean": "네이버제트",
+      "title": "1월 전분야 체험형 인턴",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50519740?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~12/20(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50515586",
+      "company_raw": "㈜소만사",
+      "company_clean": "㈜소만사",
+      "title": "정보보안 SW솔루션 제품 인증 전문가 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515586?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/31(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50516352",
+      "company_raw": "㈜평화이즈",
+      "company_clean": "㈜평화이즈",
+      "title": "의료IT전문기업 (주)평화이즈 -  QA 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50516352?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/20(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50520543",
+      "company_raw": "씨엔케어㈜",
+      "company_clean": "씨엔케어㈜",
+      "title": "씨엔케어(주) 화장품(젤네일) 품질보증 QA,QC 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520543?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/10(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50512600",
+      "company_raw": "㈜사파이어스트림테크놀로지",
+      "company_clean": "㈜사파이어스트림테크놀로지",
+      "title": "[SST] 자동차 SW 검증 엔지니어 채용(경력직)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512600?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/09(토)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50520097",
+      "company_raw": "㈜크로스포인트",
+      "company_clean": "㈜크로스포인트",
+      "title": "[12월-7개월]대기업 커머스 서비스 PMO 10년 이상 경력자를 구합니다.",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520097?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/28(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50518978",
+      "company_raw": "㈜굿씽크",
+      "company_clean": "㈜굿씽크",
+      "title": "0000 공공기관 생성형 AI 검색 시스템 프로젝트 (PMO QA)-같이 하실수있는",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518978?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/22(화)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50521406",
+      "company_raw": "㈜조인아이티",
+      "company_clean": "㈜조인아이티",
+      "title": "유지보수.품질관리/고급/여의도/27.01-6개월/영어회화가능자,운영경험자/",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50521406?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/10(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120722494",
+      "company_raw": "토스씨엑스㈜",
+      "company_clean": "토스씨엑스㈜",
+      "title": "[토스씨엑스] FDS Manager (뱅크) 채용 중",
+      "link": "https://www.albamon.com/jobs/detail/120722494?sc=612",
+      "deadline": "~12/30(수)"
+    }
+  ]
 }
