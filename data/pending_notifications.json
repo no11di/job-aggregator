@@ -1,3 +1,31 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55797558",
+      "company_raw": "(주)핀다",
+      "company_clean": "핀다",
+      "title": "[핀다] QA 엔지니어",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797558&location=ts&searchType=search&paid_fl=n&search_uuid=3df35f7b-47a6-440c-87db-6e881aa43057",
+      "deadline": "~ 01/09(토)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50522053",
+      "company_raw": "두루에너아이㈜",
+      "company_clean": "두루에너아이㈜",
+      "title": "원전 SW V&V(화이트박스 테스트) 엔지니어 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50522053?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/11(월)"
+    },
+    {
+      "platform": "jumpit",
+      "post_id": "55797558",
+      "company_raw": "핀다",
+      "company_clean": "핀다",
+      "title": "[핀다] QA 엔지니어",
+      "link": "https://www.jumpit.co.kr/position/55797558",
+      "deadline": "2027-01-09"
+    }
+  ]
 }
