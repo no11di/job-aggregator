@@ -1,3 +1,13 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "jobkorea",
+      "post_id": "120749881",
+      "company_raw": "포티투닷",
+      "company_clean": "포티투닷",
+      "title": "[현대 자회사/무료셔틀버스/판교]포티투닷 데이터라벨링 담당자 채용",
+      "link": "https://www.albamon.com/jobs/detail/120749881?sc=612",
+      "deadline": "~01/02(토)"
+    }
+  ]
 }
