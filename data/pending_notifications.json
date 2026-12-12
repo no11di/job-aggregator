@@ -1,22 +1,3 @@
 {
-  "jobs": [
-    {
-      "platform": "saramin",
-      "post_id": "55825222",
-      "company_raw": "반석써치(주)",
-      "company_clean": "반석써치",
-      "title": "[상장 X-ray 의료기]  시스템검증",
-      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55825222&location=ts&searchType=search&paid_fl=n&search_uuid=8f2ff305-6427-47ce-8d7f-659fa6e3365a",
-      "deadline": "~ 12/27(일)"
-    },
-    {
-      "platform": "jobkorea",
-      "post_id": "120740372",
-      "company_raw": "토스씨엑스㈜",
-      "company_clean": "토스씨엑스㈜",
-      "title": "[토스씨엑스] FDS Manager (토스앱 플랫폼) 채용 중",
-      "link": "https://www.albamon.com/jobs/detail/120740372?sc=612",
-      "deadline": "~12/17(목)"
-    }
-  ]
+  "jobs": []
 }
