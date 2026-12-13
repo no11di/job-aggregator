@@ -1,3 +1,13 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "jobkorea",
+      "post_id": "50531551",
+      "company_raw": "㈜아이티사람들",
+      "company_clean": "㈜아이티사람들",
+      "title": "[긴급,,,  QA/테스트 초급경력자 - 서울역근처 ]",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531551?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "모레마감"
+    }
+  ]
 }
