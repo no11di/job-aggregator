@@ -1,3 +1,58 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55827029",
+      "company_raw": "(주)멘토스",
+      "company_clean": "멘토스",
+      "title": "[서울/경기]소프트웨어 테스트 엔지니어 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55827029&location=ts&searchType=search&paid_fl=n&search_uuid=64ddd3fc-2bac-4387-b10b-94ce34ebe955",
+      "deadline": "~ 01/12(화)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55826989",
+      "company_raw": "(주)에이치알비즈코리아",
+      "company_clean": "에이치알비즈코리아",
+      "title": "개발QA 담당/ 모바일 RPG/세계적인 게임사/판교 근무",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55826989&location=ts&searchType=search&paid_fl=n&search_uuid=64ddd3fc-2bac-4387-b10b-94ce34ebe955",
+      "deadline": "~ 12/28(월)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55826993",
+      "company_raw": "(주)에이치알비즈코리아",
+      "company_clean": "에이치알비즈코리아",
+      "title": "FQA 담당/모바일 RPG/세계적인 게임사/판교",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55826993&location=ts&searchType=search&paid_fl=n&search_uuid=6cb9fd32-18f2-48f2-b300-71a84619d26a",
+      "deadline": "~ 12/28(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50531012",
+      "company_raw": "㈜멘토스",
+      "company_clean": "㈜멘토스",
+      "title": "[서울/경기] 소프트웨어 테스트 엔지니어 모집(정규직)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531012?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/13(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50530928",
+      "company_raw": "㈜티아이피",
+      "company_clean": "㈜티아이피",
+      "title": "가산디지털 IDC 센터 모니터링  OP 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50530928?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/13(수)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120763314",
+      "company_raw": "㈜컴존시스템",
+      "company_clean": "㈜컴존시스템",
+      "title": "컴퓨터 수리 및 온라인주문접수 송장출력 모집합니다.",
+      "link": "https://www.albamon.com/jobs/detail/120763314?sc=612",
+      "deadline": "~12/26(토)"
+    }
+  ]
 }
