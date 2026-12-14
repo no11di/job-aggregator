@@ -1,3 +1,22 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55840880",
+      "company_raw": "쿠팡(주)",
+      "company_clean": "쿠팡",
+      "title": "[쿠팡] 카탈로그 정책 담당자 (경력 2년 이상)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840880&location=ts&searchType=search&paid_fl=n&search_uuid=1d47cba7-8ebb-4b79-866f-7310dfd7c613",
+      "deadline": "채용시"
+    },
+    {
+      "platform": "remember",
+      "post_id": "361122",
+      "company_raw": "(주)마키나락스",
+      "company_clean": "마키나락스",
+      "title": "QA Engineer (계약직)",
+      "link": "https://career.rememberapp.co.kr/job/posting/361122",
+      "deadline": "상시채용"
+    }
+  ]
 }
