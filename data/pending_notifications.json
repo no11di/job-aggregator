@@ -1,3 +1,265 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55844074",
+      "company_raw": "(주)비비파트너스",
+      "company_clean": "비비파트너스",
+      "title": "보안솔루션사의 반도체 및 SoC칩 관련 하드웨어 보안인증",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55844074&location=ts&searchType=search&paid_fl=n&search_uuid=86422e09-ddb9-4abb-81f2-04af29bf3aba",
+      "deadline": "~ 12/30(수)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55843764",
+      "company_raw": "(주)에이아이웍스",
+      "company_clean": "에이아이웍스",
+      "title": "[에이아이웍스] SW QA 테스터 중급 모집(경력 4년 이상)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55843764&location=ts&searchType=search&paid_fl=n&search_uuid=86422e09-ddb9-4abb-81f2-04af29bf3aba",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55846853",
+      "company_raw": "(주)제이앤피메디",
+      "company_clean": "제이앤피메디",
+      "title": "[JNPMEDI] QA Associate (정규직 전환형 인턴)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846853&location=ts&searchType=search&paid_fl=n&search_uuid=d81befca-0023-44a4-9999-3252f309769f",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55846474",
+      "company_raw": "주식회사 벨로크",
+      "company_clean": "벨로크",
+      "title": "주식회사 벨로크 연구소 WEB/AI 개발자 충원(아이오브젝트팀)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846474&location=ts&searchType=search&paid_fl=n&search_uuid=d81befca-0023-44a4-9999-3252f309769f",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55845527",
+      "company_raw": "주식회사비큐에이아이",
+      "company_clean": "비큐에이아이",
+      "title": "AI 데이터 품질 검증 담당자(Data QA)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55845527&location=ts&searchType=search&paid_fl=n&search_uuid=d81befca-0023-44a4-9999-3252f309769f",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55841972",
+      "company_raw": "(주)클라우드네트웍스",
+      "company_clean": "클라우드네트웍스",
+      "title": "[클라우드네트웍스] AI 솔루션 엔지니어 모집 (경력)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55841972&location=ts&searchType=search&paid_fl=n&search_uuid=d81befca-0023-44a4-9999-3252f309769f",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55848142",
+      "company_raw": "(주)두플",
+      "company_clean": "두플",
+      "title": "개발 가능한 QA 엔지니어 (초중급 2명-AI, Python, C# 또는 C++)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55848142&location=ts&searchType=search&paid_fl=n&search_uuid=46c85aa2-e2fb-42d7-a916-9c7b3af9fa5f",
+      "deadline": "채용시"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55840586",
+      "company_raw": "(주)플렉스시스템",
+      "company_clean": "플렉스시스템",
+      "title": "2027년 ㈜플렉스시스템 부문별 인재 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840586&location=ts&searchType=search&paid_fl=n&search_uuid=46c85aa2-e2fb-42d7-a916-9c7b3af9fa5f",
+      "deadline": "~ 01/13(수)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55843672",
+      "company_raw": "(주)메디칼파크",
+      "company_clean": "메디칼파크",
+      "title": "메디칼파크 서비스 엔지니어 담당자  채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55843672&location=ts&searchType=search&paid_fl=n&search_uuid=46c85aa2-e2fb-42d7-a916-9c7b3af9fa5f",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55842217",
+      "company_raw": "(주)수커리어컨설팅",
+      "company_clean": "수커리어컨설팅",
+      "title": "(외국계) 글로벌 시험인증기관 네트워크 기술책임자",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55842217&location=ts&searchType=search&paid_fl=n&search_uuid=46c85aa2-e2fb-42d7-a916-9c7b3af9fa5f",
+      "deadline": "~ 12/30(수)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55841455",
+      "company_raw": "원텍 (주)",
+      "company_clean": "원텍",
+      "title": "[코스닥상장사] 원텍(주)  Firmware 엔지니어 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55841455&location=ts&searchType=search&paid_fl=n&search_uuid=46c85aa2-e2fb-42d7-a916-9c7b3af9fa5f",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55846871",
+      "company_raw": "(주)제이앤피메디",
+      "company_clean": "제이앤피메디",
+      "title": "[JNPMEDI] CSV Specialist 모집 (인천/송도)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846871&location=ts&searchType=search&paid_fl=n&search_uuid=bccb0477-5f85-4625-b231-713be9a17fe7",
+      "deadline": "~ 01/14(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50545437",
+      "company_raw": "㈜제이앤피메디",
+      "company_clean": "㈜제이앤피메디",
+      "title": "[JNPMEDI] QA Associate (정규직 전환형 인턴) 모집 (인천/송도)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545437?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~01/15(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50545420",
+      "company_raw": "㈜제이앤피메디",
+      "company_clean": "㈜제이앤피메디",
+      "title": "[JNPMEDI] CSV Specialist 모집 (인천/송도)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545420?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~01/15(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50543328",
+      "company_raw": "오픈핸즈㈜",
+      "company_clean": "오픈핸즈㈜",
+      "title": "[오픈핸즈] S/W TEST 직무 인재 모집 (장애인 우대)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543328?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/27(일)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50544582",
+      "company_raw": "㈜비큐에이아이",
+      "company_clean": "㈜비큐에이아이",
+      "title": "AI 데이터 품질 검증 담당자 (Data QA)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50544582?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/15(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50542035",
+      "company_raw": "㈜서인시스템",
+      "company_clean": "㈜서인시스템",
+      "title": "공공프로젝트 운영 사업관리 인력을 모집합니다.",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542035?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~12/18(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50537035",
+      "company_raw": "㈜사파이어스트림테크놀로지",
+      "company_clean": "㈜사파이어스트림테크놀로지",
+      "title": "[SST] Live Regression 및 형상 관리자 채용(신입/경력)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50537035?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/14(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50540735",
+      "company_raw": "AP위성㈜",
+      "company_clean": "AP위성㈜",
+      "title": "[AP위성㈜] 위성 품질팀 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50540735?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50540660",
+      "company_raw": "㈜허니냅스",
+      "company_clean": "㈜허니냅스",
+      "title": "QA , RA 담당자 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50540660?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/15(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50540409",
+      "company_raw": "씨엔케어㈜",
+      "company_clean": "씨엔케어㈜",
+      "title": "씨엔케어(주) 화장품(젤네일) 품질보증 QA,QC 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50540409?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/15(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50546541",
+      "company_raw": "두플",
+      "company_clean": "두플",
+      "title": "개발 가능한 QA엔지니어 (초중급 2명 - AI, Python, C# 또는 C++)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546541?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/15(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50542884",
+      "company_raw": "비비디글로벌㈜",
+      "company_clean": "비비디글로벌㈜",
+      "title": "웹사이트 및 업무시스템 운영·유지보수 인력 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542884?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50546265",
+      "company_raw": "쿠팡 주식회사",
+      "company_clean": "쿠팡",
+      "title": "[CPLB] 제품검수 및 컴플라이언스 운영 담당 (계약직/재택병행)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546265?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/14(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50540699",
+      "company_raw": "엠케이시스템",
+      "company_clean": "엠케이시스템",
+      "title": "영어 가능한 QA 구인",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50540699?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/15(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120802898",
+      "company_raw": "(리페어센터)김포공항/합정역/부평/청라/송도/운서 셔틀",
+      "company_clean": "리페어센터김포공항/합정역/부평/청라/송도/운서 셔틀",
+      "title": "9to6/영종도/주5일/전자회로도 판독이해가능자 및 전자기기기능사 모집",
+      "link": "https://www.albamon.com/jobs/detail/120802898?sc=612",
+      "deadline": "~01/04(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "287904",
+      "company_raw": "㈜플레이위드코리아",
+      "company_clean": "㈜플레이위드코리아",
+      "title": "[PLAYWITHKOREA] QA담당 경력사원 모집",
+      "link": "https://www.gamejob.co.kr/List_GI/GIB_Read.asp?GI_No=287904&sc=612",
+      "deadline": "~01/18(월)"
+    },
+    {
+      "platform": "remember",
+      "post_id": "361221",
+      "company_raw": "(주)델타엑스",
+      "company_clean": "델타엑스",
+      "title": "[DeltaX] AI·ESS 품질팀 경력직 채용",
+      "link": "https://career.rememberapp.co.kr/job/posting/361221",
+      "deadline": "2026-12-28"
+    },
+    {
+      "platform": "remember",
+      "post_id": "361234",
+      "company_raw": "(주)비큐AI",
+      "company_clean": "비큐AI",
+      "title": "AI 데이터 품질 검증 담당자(QA)",
+      "link": "https://career.rememberapp.co.kr/job/posting/361234",
+      "deadline": "상시채용"
+    }
+  ]
 }
