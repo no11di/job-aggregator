@@ -1,3 +1,22 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "jumpit",
+      "post_id": "55867338",
+      "company_raw": "인젠트",
+      "company_clean": "인젠트",
+      "title": "SQA Engineer 경력직 채용",
+      "link": "https://www.jumpit.co.kr/position/55867338",
+      "deadline": "2027-01-15"
+    },
+    {
+      "platform": "remember",
+      "post_id": "361568",
+      "company_raw": "라이나생명보험(주)",
+      "company_clean": "라이나생명보험",
+      "title": "IT Quality Assurance Engineer",
+      "link": "https://career.rememberapp.co.kr/job/posting/361568",
+      "deadline": "2026-12-30"
+    }
+  ]
 }
