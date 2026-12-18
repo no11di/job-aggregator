@@ -1,3 +1,22 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55875405",
+      "company_raw": "(주)콜로세움코퍼레이션",
+      "company_clean": "콜로세움코퍼레이션",
+      "title": "QA Engineer (5년이상)",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55875405&location=ts&searchType=search&paid_fl=n&search_uuid=b205b642-011b-44f6-a10c-7c567122fa51",
+      "deadline": "~ 01/17(일)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55877465",
+      "company_raw": "로펙스아시아(주)",
+      "company_clean": "로펙스아시아",
+      "title": "Application Engineer 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877465&location=ts&searchType=search&paid_fl=n&search_uuid=86aeab91-2631-499e-a831-0f537e56eb17",
+      "deadline": "~ 01/17(일)"
+    }
+  ]
 }
