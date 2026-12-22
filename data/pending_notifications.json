@@ -1,22 +1,3 @@
 {
-  "jobs": [
-    {
-      "platform": "jobkorea",
-      "post_id": "50547026",
-      "company_raw": "㈜서울게임",
-      "company_clean": "㈜서울게임",
-      "title": "코스프레 크리에이터 양성 과정 교육 강사 모집",
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50547026?rPageCode=SL&logpath=21&sn=6&sc=611",
-      "deadline": "상시채용"
-    },
-    {
-      "platform": "jobkorea",
-      "post_id": "5804486",
-      "company_raw": "주식회사 위17(WE17)",
-      "company_clean": "위17WE17",
-      "title": "신입 모바일 테스트 엔지니어 채용",
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/5804486/Ext?siteCode=WN&sc=",
-      "deadline": "~02/01(월)"
-    }
-  ]
+  "jobs": []
 }
