@@ -1,13 +1,3 @@
 {
-  "jobs": [
-    {
-      "platform": "saramin",
-      "post_id": "55912278",
-      "company_raw": "(주)아이씨알",
-      "company_clean": "아이씨알",
-      "title": "사이버보안테스트(산업제어기기,무선,의료기기제품 등)경력채용",
-      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55912278&location=ts&searchType=search&paid_fl=n&search_uuid=bdb6c8bb-21c7-4257-85b9-bc21ad9791db",
-      "deadline": "~ 01/22(금)"
-    }
-  ]
+  "jobs": []
 }
