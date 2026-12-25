@@ -1,22 +1,3 @@
 {
-  "jobs": [
-    {
-      "platform": "saramin",
-      "post_id": "55932146",
-      "company_raw": "(주)에이치알비즈코리아",
-      "company_clean": "에이치알비즈코리아",
-      "title": "개발QA 담당/ 모바일 RPG/세계적인 게임사/판교 근무",
-      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932146&location=ts&searchType=search&paid_fl=n&search_uuid=be38b8ba-e651-4c40-82fe-bde13c40ef61",
-      "deadline": "~ 01/09(토)"
-    },
-    {
-      "platform": "saramin",
-      "post_id": "55932155",
-      "company_raw": "(주)에이치알비즈코리아",
-      "company_clean": "에이치알비즈코리아",
-      "title": "FQA 담당/모바일 RPG/세계적인 게임사/판교",
-      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932155&location=ts&searchType=search&paid_fl=n&search_uuid=69525d69-7380-4a14-9f83-4dfc96a3959f",
-      "deadline": "~ 01/09(토)"
-    }
-  ]
+  "jobs": []
 }
