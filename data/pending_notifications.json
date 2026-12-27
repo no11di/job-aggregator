@@ -1,3 +1,40 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55935948",
+      "company_raw": "(주)지에스아이오토모티브",
+      "company_clean": "지에스아이오토모티브",
+      "title": "SW 품질 SQA(Python, APP, Web) 인원 정규직 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935948&location=ts&searchType=search&paid_fl=n&search_uuid=e778c50d-790f-40ee-8a96-13d74246c026",
+      "deadline": "~ 01/26(화)"
+    },
+    {
+      "platform": "saramin",
+      "post_id": "55921004",
+      "company_raw": "명화공업(주)",
+      "company_clean": "명화공업",
+      "title": "2026년 본사 및 관계사 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55921004&location=ts&searchType=search&paid_fl=n&search_uuid=8ef6aa0d-466f-4602-8367-9aedb6159ac3",
+      "deadline": "~ 01/04(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50590304",
+      "company_raw": "㈜파리크라상",
+      "company_clean": "㈜파리크라상",
+      "title": "각 부문 채용(공정QA/단순노무/생산/안전점검/세탁실)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590304?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/07(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50601022",
+      "company_raw": "㈜바틀",
+      "company_clean": "㈜바틀",
+      "title": "[재택] PC 게임 최후의경마 QA 테스터 아르바이트 1명 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50601022?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/26(화)"
+    }
+  ]
 }
