@@ -1,3 +1,139 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "jobkorea",
+      "post_id": "50610603",
+      "company_raw": "(주)제일에스티",
+      "company_clean": "제일에스티",
+      "title": "㈜제일에스티 각 분야 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610603?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50610148",
+      "company_raw": "NC",
+      "company_clean": "NC",
+      "title": "[NC][단기계약직][AION2] 데이터 검증 테스터 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610148?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "~01/28(목)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50614466",
+      "company_raw": "㈜티유",
+      "company_clean": "㈜티유",
+      "title": "소프트웨어 QA / PMO 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50614466?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50614118",
+      "company_raw": "대신네트웍스㈜",
+      "company_clean": "대신네트웍스㈜",
+      "title": "가상화 인프라 관련 신입/경력직 인재를 모십니다.",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50614118?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50614102",
+      "company_raw": "㈜넥스트코드",
+      "company_clean": "㈜넥스트코드",
+      "title": "[보험사] AI 에이전트 품질/평가 리드 모집(QA)",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50614102?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50612938",
+      "company_raw": "㈜스트롱홀드테크놀로지",
+      "company_clean": "㈜스트롱홀드테크놀로지",
+      "title": "(주)스트롱홀드테크놀로지 품질운영팀(QA) 채용공고",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50612938?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50612149",
+      "company_raw": "아우토크립트㈜",
+      "company_clean": "아우토크립트㈜",
+      "title": "모빌리티 보안 솔루션 QA/QC 엔지니어 [경력]",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50612149?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50609980",
+      "company_raw": "㈜아이페이지온",
+      "company_clean": "㈜아이페이지온",
+      "title": "[신입] 시스템 엔지니어 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609980?rPageCode=SL&logpath=21&sn=6&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50613809",
+      "company_raw": "㈜테스트코윈(testcowin",
+      "company_clean": "㈜테스트코윈testcowin",
+      "title": "(Web/App) 테스트엔지니어 SQA 검증 모집",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613809?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/08(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50613701",
+      "company_raw": "㈜허니냅스",
+      "company_clean": "㈜허니냅스",
+      "title": "QMS 담당자 채용",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613701?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "50610621",
+      "company_raw": "㈜범소프트",
+      "company_clean": "㈜범소프트",
+      "title": "보험사 it지원/ 운영/ 테스터 인력/java/초급(1년이상) 1명/ 27.01.04-",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610621?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~01/29(금)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "120961847",
+      "company_raw": "LG유플러스",
+      "company_clean": "LG유플러스",
+      "title": "[자격증 지원] 네트워크/서버 관제, 모니터링 정규직 채용(교대근무)",
+      "link": "https://www.albamon.com/jobs/detail/120961847?sc=612",
+      "deadline": "~01/18(월)"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "288244",
+      "company_raw": "디나미스원㈜",
+      "company_clean": "디나미스원㈜",
+      "title": "[아스트라에 오라티오] FQA 및 밸런스 QA 모집",
+      "link": "https://www.gamejob.co.kr/List_GI/GIB_Read.asp?GI_No=288244&sc=612",
+      "deadline": "상시채용"
+    },
+    {
+      "platform": "jobkorea",
+      "post_id": "288213",
+      "company_raw": "NC",
+      "company_clean": "NC",
+      "title": "[NC][단기계약직][AION2] 데이터 검증 테스터 모집",
+      "link": "https://www.gamejob.co.kr/List_GI/GIB_Read.asp?GI_No=288213&sc=612",
+      "deadline": "~01/28(목)"
+    },
+    {
+      "platform": "jumpit",
+      "post_id": "55953341",
+      "company_raw": "티시스아이티",
+      "company_clean": "티시스아이티",
+      "title": "품질관리(생명보험)",
+      "link": "https://www.jumpit.co.kr/position/55953341",
+      "deadline": "2027-01-27"
+    }
+  ]
 }
