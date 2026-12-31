@@ -1,13 +1,3 @@
 {
-  "jobs": [
-    {
-      "platform": "jobkorea",
-      "post_id": "50621295",
-      "company_raw": "㈜제이엔케이소프트(JNK So",
-      "company_clean": "㈜제이엔케이소프트JNK So",
-      "title": "Java 스프링 프레임워크(Spring Framework) 고도화 사업",
-      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50621295?rPageCode=SL&logpath=21&sn=6&sc=611",
-      "deadline": "~01/30(토)"
-    }
-  ]
+  "jobs": []
 }
