@@ -1,6 +1,6 @@
 {
-  "total_companies": 334,
-  "total_jobs": 521,
+  "total_companies": 335,
+  "total_jobs": 523,
   "data": [
     {
       "company_name": "엔터웨이파트너스",
@@ -10,7 +10,7 @@
           "platform": "saramin",
           "post_id": "55964908",
           "title": "SQA(소프트웨어 품질 담당자)-CES수상 유망 로봇스타트업",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55964908&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55964908&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/14(목)",
           "is_new": false
         }
@@ -24,7 +24,7 @@
           "platform": "saramin",
           "post_id": "55935948",
           "title": "SW 품질 SQA(Python, APP, Web) 인원 정규직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935948&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935948&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/26(화)",
           "is_new": false
         },
@@ -46,7 +46,7 @@
           "platform": "saramin",
           "post_id": "55923030",
           "title": "[일진그룹] 초음파 진단기 SQA 사원급",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55923030&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55923030&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/23(토)",
           "is_new": false
         }
@@ -60,7 +60,7 @@
           "platform": "saramin",
           "post_id": "55905206",
           "title": "[아카라라이프] 앱 검증 및 기술지원(SQA) : 경력 1년~3년",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55905206&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55905206&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/04(월)",
           "is_new": false
         }
@@ -74,7 +74,7 @@
           "platform": "saramin",
           "post_id": "55867338",
           "title": "SQA Engineer 경력직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867338&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867338&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/15(금)",
           "is_new": false
         },
@@ -96,7 +96,7 @@
           "platform": "saramin",
           "post_id": "55769408",
           "title": "[서울역/용산/용인흥덕][경력직] 이커머스 프로세스 검증 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769408&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769408&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/06(수)",
           "is_new": false
         },
@@ -111,28 +111,6 @@
       ]
     },
     {
-      "company_name": "피아스페이스",
-      "company_raw": "피아스페이스(주)",
-      "postings": [
-        {
-          "platform": "saramin",
-          "post_id": "55961617",
-          "title": "[피아스페이스] QA 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55961617&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
-          "deadline": "~ 01/31(일)",
-          "is_new": false
-        },
-        {
-          "platform": "jobkorea",
-          "post_id": "50616611",
-          "title": "[피아스페이스] QA 엔지니어",
-          "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50616611?rPageCode=SL&logpath=21&sn=6&sc=611",
-          "deadline": "~01/30(토)",
-          "is_new": false
-        }
-      ]
-    },
-    {
       "company_name": "키다리스튜디오",
       "company_raw": "(주)키다리스튜디오",
       "postings": [
@@ -140,7 +118,7 @@
           "platform": "saramin",
           "post_id": "55964028",
           "title": "[다우키움 계열사] QA 담당 (5년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55964028&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55964028&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/29(금)",
           "is_new": false
         },
@@ -171,6 +149,28 @@
       ]
     },
     {
+      "company_name": "피아스페이스",
+      "company_raw": "피아스페이스(주)",
+      "postings": [
+        {
+          "platform": "saramin",
+          "post_id": "55961617",
+          "title": "[피아스페이스] QA 엔지니어",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55961617&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
+          "deadline": "~ 01/31(일)",
+          "is_new": false
+        },
+        {
+          "platform": "jobkorea",
+          "post_id": "50616611",
+          "title": "[피아스페이스] QA 엔지니어",
+          "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50616611?rPageCode=SL&logpath=21&sn=6&sc=611",
+          "deadline": "~01/30(토)",
+          "is_new": false
+        }
+      ]
+    },
+    {
       "company_name": "비비파트너스",
       "company_raw": "(주)비비파트너스",
       "postings": [
@@ -178,7 +178,7 @@
           "platform": "saramin",
           "post_id": "55973250",
           "title": "보안솔루션사의 반도체 및 SoC칩 관련 하드웨어 보안인증",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973250&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973250&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/12(화)",
           "is_new": false
         },
@@ -186,7 +186,7 @@
           "platform": "saramin",
           "post_id": "55955413",
           "title": "HW 보안 솔루션 전문사에서 아날로그 직접회로 설계 및 검증",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55955413&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55955413&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/13(수)",
           "is_new": false
         },
@@ -194,7 +194,7 @@
           "platform": "saramin",
           "post_id": "55895448",
           "title": "HW 보안 솔루션 전문사에서 SoC 반도체 칩 개발 팀장 및 팀원",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55895448&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55895448&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/04(월)",
           "is_new": false
         }
@@ -208,7 +208,7 @@
           "platform": "saramin",
           "post_id": "55960297",
           "title": "QA Manager",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55960297&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55960297&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/29(금)",
           "is_new": false
         },
@@ -230,7 +230,7 @@
           "platform": "saramin",
           "post_id": "55950974",
           "title": "(주)유비온 플랫폼엔지니어링팀 신규 운영자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55950974&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55950974&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/28(목)",
           "is_new": false
         }
@@ -244,7 +244,7 @@
           "platform": "saramin",
           "post_id": "55732334",
           "title": "(주)디오 소프트웨어 QA 담당자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55732334&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55732334&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/31(일)",
           "is_new": false
         },
@@ -266,7 +266,7 @@
           "platform": "saramin",
           "post_id": "55676976",
           "title": "임상시험IT솔루션 - 고객/서비스 지원 담당자",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55676976&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55676976&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "채용시",
           "is_new": false
         },
@@ -274,7 +274,7 @@
           "platform": "saramin",
           "post_id": "55845050",
           "title": "임상시험IT솔루션 - 고객/서비스지원 담당자",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55845050&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55845050&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/14(목)",
           "is_new": false
         }
@@ -288,7 +288,7 @@
           "platform": "saramin",
           "post_id": "55925665",
           "title": "국내 선도 모빌리티 기업 - 자동차 SW 품질 및 사이버보안 총괄",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55925665&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55925665&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "채용시",
           "is_new": false
         }
@@ -302,7 +302,7 @@
           "platform": "saramin",
           "post_id": "55867075",
           "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 품질관리 경력",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867075&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867075&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "오늘마감",
           "is_new": false
         },
@@ -310,7 +310,7 @@
           "platform": "saramin",
           "post_id": "55867070",
           "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 사업관리 경력",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867070&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867070&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "오늘마감",
           "is_new": false
         },
@@ -318,7 +318,7 @@
           "platform": "saramin",
           "post_id": "55867068",
           "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 DA 경력",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867068&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867068&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "오늘마감",
           "is_new": false
         },
@@ -326,7 +326,7 @@
           "platform": "saramin",
           "post_id": "55867064",
           "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 TA 경력",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867064&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867064&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "오늘마감",
           "is_new": false
         },
@@ -334,7 +334,7 @@
           "platform": "saramin",
           "post_id": "55867060",
           "title": "그룹사 대기업, IT계열사, 공공 SI 프로젝트 AA 경력",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867060&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867060&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "오늘마감",
           "is_new": false
         }
@@ -348,7 +348,7 @@
           "platform": "saramin",
           "post_id": "55670301",
           "title": "제품 QA 경력자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55670301&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55670301&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/05(화)",
           "is_new": false
         },
@@ -356,7 +356,7 @@
           "platform": "saramin",
           "post_id": "55775713",
           "title": "제품 인증 담당자",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775713&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775713&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/05(화)",
           "is_new": false
         }
@@ -370,7 +370,7 @@
           "platform": "saramin",
           "post_id": "55828387",
           "title": "금융 도메인 검증 경험자 (경력 필수)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55828387&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55828387&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/13(수)",
           "is_new": false
         },
@@ -378,7 +378,7 @@
           "platform": "saramin",
           "post_id": "55752293",
           "title": "자동화 / 성능 테스트 엔지니어 채용의 件",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55752293&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55752293&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/05(화)",
           "is_new": false
         },
@@ -386,7 +386,7 @@
           "platform": "saramin",
           "post_id": "55752264",
           "title": "S/W QA & Test Engineer (신입/경력) 모집합니다.",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55752264&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55752264&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/05(화)",
           "is_new": false
         },
@@ -408,7 +408,7 @@
           "platform": "saramin",
           "post_id": "55771852",
           "title": "[(주)알트에이] 인프라 구축·운영 엔지니어 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55771852&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55771852&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "채용시",
           "is_new": false
         },
@@ -430,7 +430,7 @@
           "platform": "saramin",
           "post_id": "55731584",
           "title": "[alticast] 플랫폼서비스 검증 QA Manager (경력직 채용)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55731584&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55731584&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/31(일)",
           "is_new": false
         },
@@ -438,7 +438,7 @@
           "platform": "saramin",
           "post_id": "55832628",
           "title": "사업개발/영업 담당자 채용 (1명)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832628&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832628&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 02/12(금)",
           "is_new": false
         }
@@ -452,7 +452,7 @@
           "platform": "saramin",
           "post_id": "55532345",
           "title": "[중견/정규직/그룹계열사] 증권 플랫폼(채널) 품질 파트",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55532345&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55532345&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "채용시",
           "is_new": false
         }
@@ -466,8 +466,30 @@
           "platform": "saramin",
           "post_id": "55781664",
           "title": "비컴솔루션 SK하이닉스(이천) SQA 운영 부문 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781664&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781664&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/29(금)",
+          "is_new": false
+        }
+      ]
+    },
+    {
+      "company_name": "에이치알비즈코리아",
+      "company_raw": "(주)에이치알비즈코리아",
+      "postings": [
+        {
+          "platform": "saramin",
+          "post_id": "55932146",
+          "title": "개발QA 담당/ 모바일 RPG/세계적인 게임사/판교 근무",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932146&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
+          "deadline": "~ 01/09(토)",
+          "is_new": false
+        },
+        {
+          "platform": "saramin",
+          "post_id": "55932155",
+          "title": "FQA 담당/모바일 RPG/세계적인 게임사/판교",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932155&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
+          "deadline": "~ 01/09(토)",
           "is_new": false
         }
       ]
@@ -480,7 +502,7 @@
           "platform": "saramin",
           "post_id": "55363937",
           "title": "기획/영업/개발(SW/HW)/기술(PM)/고객지원(CS)/QA/재무 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55363937&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55363937&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/03(일)",
           "is_new": false
         }
@@ -494,30 +516,8 @@
           "platform": "saramin",
           "post_id": "55949939",
           "title": "KCNC 각 부문 신입/경력사원 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55949939&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55949939&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/17(일)",
-          "is_new": false
-        }
-      ]
-    },
-    {
-      "company_name": "에이치알비즈코리아",
-      "company_raw": "(주)에이치알비즈코리아",
-      "postings": [
-        {
-          "platform": "saramin",
-          "post_id": "55932146",
-          "title": "개발QA 담당/ 모바일 RPG/세계적인 게임사/판교 근무",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932146&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
-          "deadline": "~ 01/09(토)",
-          "is_new": false
-        },
-        {
-          "platform": "saramin",
-          "post_id": "55932155",
-          "title": "FQA 담당/모바일 RPG/세계적인 게임사/판교",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932155&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
-          "deadline": "~ 01/09(토)",
           "is_new": false
         }
       ]
@@ -530,7 +530,7 @@
           "platform": "saramin",
           "post_id": "55915701",
           "title": "SW 엔지니어 채용 (NB-IoT / Kepco)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55915701&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55915701&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/22(금)",
           "is_new": false
         }
@@ -544,7 +544,7 @@
           "platform": "saramin",
           "post_id": "55893108",
           "title": "[판교] 프린터(HW) 동작시험 및 테스트 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55893108&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55893108&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/11(월)",
           "is_new": false
         },
@@ -566,7 +566,7 @@
           "platform": "saramin",
           "post_id": "55878122",
           "title": "[유명 IT 대기업] 로봇 테스트 엔지니어 (공학계열 신입 환영)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55878122&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55878122&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "채용시",
           "is_new": false
         }
@@ -580,7 +580,7 @@
           "platform": "saramin",
           "post_id": "55829647",
           "title": "QA·테스터 정규직 채용(Web/Mobile App)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55829647&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55829647&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/13(수)",
           "is_new": false
         },
@@ -588,7 +588,7 @@
           "platform": "saramin",
           "post_id": "55529498",
           "title": "[판교] SW QA / 테스터 정규직 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55529498&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55529498&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/09(토)",
           "is_new": false
         }
@@ -602,7 +602,7 @@
           "platform": "saramin",
           "post_id": "55773849",
           "title": "[평촌] SW테스트엔지니어(QA) 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55773849&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55773849&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 02/05(금)",
           "is_new": false
         },
@@ -624,7 +624,7 @@
           "platform": "saramin",
           "post_id": "55735069",
           "title": "E-commerce 플랫폼 QA 인재  채용(경력 7년 / 커머스 경력 필수)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55735069&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55735069&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "오늘마감",
           "is_new": false
         },
@@ -632,7 +632,7 @@
           "platform": "saramin",
           "post_id": "55470729",
           "title": "커머스 플랫폼 QA/테스트 엔지니어 채용 (경력 1~5년)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55470729&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55470729&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "내일마감",
           "is_new": false
         },
@@ -654,7 +654,7 @@
           "platform": "saramin",
           "post_id": "55846853",
           "title": "[JNPMEDI] QA Associate (정규직 전환형 인턴)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846853&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846853&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/14(목)",
           "is_new": false
         },
@@ -662,7 +662,7 @@
           "platform": "saramin",
           "post_id": "55846871",
           "title": "[JNPMEDI] CSV Specialist 모집 (인천/송도)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846871&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846871&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "~ 01/14(목)",
           "is_new": false
         },
@@ -692,7 +692,7 @@
           "platform": "saramin",
           "post_id": "55690967",
           "title": "[글로벌 의료기기] 사이노슈어 루트로닉 부문별 인재 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55690967&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55690967&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/03(일)",
           "is_new": false
         },
@@ -722,7 +722,7 @@
           "platform": "saramin",
           "post_id": "55653329",
           "title": "각 부문별 신입 및 경력모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55653329&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55653329&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/31(일)",
           "is_new": false
         }
@@ -736,9 +736,9 @@
           "platform": "saramin",
           "post_id": "55964966",
           "title": "㈜위즈코리아 '27년 상반기 정기 채용 신입/경력 사원 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55964966&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55964966&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 02/28(일)",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -750,7 +750,7 @@
           "platform": "saramin",
           "post_id": "55944124",
           "title": "의료기기 로봇 스타트업 SQA S/W품질담당 경력직(3년이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55944124&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55944124&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/12(화)",
           "is_new": false
         }
@@ -764,7 +764,7 @@
           "platform": "saramin",
           "post_id": "55918677",
           "title": "SQA 엔지니어 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55918677&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55918677&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/22(금)",
           "is_new": false
         },
@@ -772,7 +772,7 @@
           "platform": "saramin",
           "post_id": "55954812",
           "title": "품질경영시스템(QMS) 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55954812&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55954812&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/28(목)",
           "is_new": false
         },
@@ -802,7 +802,7 @@
           "platform": "saramin",
           "post_id": "55875405",
           "title": "QA Engineer (5년이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55875405&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55875405&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/17(일)",
           "is_new": false
         },
@@ -817,6 +817,50 @@
       ]
     },
     {
+      "company_name": "해커스교육그룹",
+      "company_raw": "해커스교육그룹",
+      "postings": [
+        {
+          "platform": "saramin",
+          "post_id": "55971169",
+          "title": "2027년 해커스 교육그룹 [신입/경력] 각 부문별 채용공고",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971169&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
+          "deadline": "~ 01/31(일)",
+          "is_new": false
+        }
+      ]
+    },
+    {
+      "company_name": "엔젤로보틱스",
+      "company_raw": "(주)엔젤로보틱스",
+      "postings": [
+        {
+          "platform": "saramin",
+          "post_id": "55972715",
+          "title": "2026 엔젤로보틱스 서울/하남 사업장 각 분야 채용",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972715&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
+          "deadline": "~ 01/31(일)",
+          "is_new": false
+        },
+        {
+          "platform": "saramin",
+          "post_id": "55972708",
+          "title": "2026 엔젤로보틱스 Physical AI 사업부문(대전) 각 분야 채용",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972708&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
+          "deadline": "~ 01/31(일)",
+          "is_new": false
+        },
+        {
+          "platform": "remember",
+          "post_id": "337661",
+          "title": "[엔젤로보틱스] Software Quality Assurance (SW QA)",
+          "link": "https://career.rememberapp.co.kr/job/posting/337661",
+          "deadline": "상시채용",
+          "is_new": false
+        }
+      ]
+    },
+    {
       "company_name": "지엔코",
       "company_raw": "(주)지엔코",
       "postings": [
@@ -824,7 +868,7 @@
           "platform": "saramin",
           "post_id": "55965749",
           "title": "[Thursday Island] ㈜지엔코 시스템부문 개발팀 경력직원 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55965749&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55965749&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/14(목)",
           "is_new": false
         }
@@ -838,7 +882,7 @@
           "platform": "saramin",
           "post_id": "55972663",
           "title": "QA Manager (3년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972663&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972663&location=ts&searchType=search&paid_fl=n&search_uuid=3f6da635-ba9e-4b42-a2e6-97c60aed6a94",
           "deadline": "~ 01/15(금)",
           "is_new": false
         }
@@ -852,7 +896,7 @@
           "platform": "saramin",
           "post_id": "55921004",
           "title": "2026년 본사 및 관계사 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55921004&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55921004&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/04(월)",
           "is_new": false
         }
@@ -866,7 +910,7 @@
           "platform": "saramin",
           "post_id": "55975259",
           "title": "콘텐츠 침해 검증 담당 (팀장 후보 · AI 활용)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55975259&location=ts&searchType=search&paid_fl=n&search_uuid=f1b04a34-95a8-4e54-b681-eb78dc6742b6",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55975259&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/10(일)",
           "is_new": false
         }
@@ -880,7 +924,7 @@
           "platform": "saramin",
           "post_id": "55974095",
           "title": "[노츠] Web/App 소프트웨어 테스트 엔지니어 모집 (성수/강남)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974095&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974095&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/15(금)",
           "is_new": false
         },
@@ -888,7 +932,7 @@
           "platform": "saramin",
           "post_id": "55974108",
           "title": "[노츠] 의료기기 소프트웨어 테스트 엔지니어 모집 (제 2판교)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974108&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974108&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/15(금)",
           "is_new": false
         },
@@ -896,7 +940,7 @@
           "platform": "saramin",
           "post_id": "55974104",
           "title": "[노츠] 자동화 테스트 엔지니어 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974104&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974104&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/15(금)",
           "is_new": false
         }
@@ -910,7 +954,7 @@
           "platform": "saramin",
           "post_id": "55973661",
           "title": "[IT기술지원/CS]IT솔루션 고객관리 및 원격 운영 엔지니어 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973661&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973661&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/30(토)",
           "is_new": false
         }
@@ -924,7 +968,7 @@
           "platform": "saramin",
           "post_id": "55973595",
           "title": "SW검증/ASPICE 프로세스/10~18년/자동차전장부품사",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973595&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973595&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/11(월)",
           "is_new": false
         },
@@ -932,7 +976,7 @@
           "platform": "saramin",
           "post_id": "55972426",
           "title": "의료기기 QA,QMS/4등급/12~16년/강원/바이오헬스케어기업",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972426&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972426&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/13(수)",
           "is_new": false
         }
@@ -946,38 +990,8 @@
           "platform": "saramin",
           "post_id": "55973065",
           "title": "[알앤알스퀘어] 풀스택 개발자 채용 (웹/앱 서비스개발.기획)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973065&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55973065&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "채용시",
-          "is_new": false
-        }
-      ]
-    },
-    {
-      "company_name": "엔젤로보틱스",
-      "company_raw": "(주)엔젤로보틱스",
-      "postings": [
-        {
-          "platform": "saramin",
-          "post_id": "55972715",
-          "title": "2026 엔젤로보틱스 서울/하남 사업장 각 분야 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972715&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
-          "deadline": "~ 01/31(일)",
-          "is_new": true
-        },
-        {
-          "platform": "saramin",
-          "post_id": "55972708",
-          "title": "2026 엔젤로보틱스 Physical AI 사업부문(대전) 각 분야 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972708&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
-          "deadline": "~ 01/31(일)",
-          "is_new": true
-        },
-        {
-          "platform": "remember",
-          "post_id": "337661",
-          "title": "[엔젤로보틱스] Software Quality Assurance (SW QA)",
-          "link": "https://career.rememberapp.co.kr/job/posting/337661",
-          "deadline": "상시채용",
           "is_new": false
         }
       ]
@@ -990,7 +1004,7 @@
           "platform": "saramin",
           "post_id": "55840880",
           "title": "[쿠팡] 카탈로그 정책 담당자 (경력 1년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840880&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840880&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "채용시",
           "is_new": false
         },
@@ -1044,23 +1058,9 @@
           "platform": "saramin",
           "post_id": "55972040",
           "title": "[AI 통역 서비스] 현장/온라인 운영 담당",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972040&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972040&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "채용시",
           "is_new": false
-        }
-      ]
-    },
-    {
-      "company_name": "해커스교육그룹",
-      "company_raw": "해커스교육그룹",
-      "postings": [
-        {
-          "platform": "saramin",
-          "post_id": "55971169",
-          "title": "2027년 해커스 교육그룹 [신입/경력] 각 부문별 채용공고",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971169&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
-          "deadline": "~ 01/31(일)",
-          "is_new": true
         }
       ]
     },
@@ -1072,7 +1072,7 @@
           "platform": "saramin",
           "post_id": "55616614",
           "title": "[경력]온라인 시스템 및 서비스 기획자 PA QA 모집 5년",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55616614&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55616614&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/18(월)",
           "is_new": false
         },
@@ -1080,7 +1080,7 @@
           "platform": "saramin",
           "post_id": "55827939",
           "title": "[경력] 온라인 시스템 및 서비스 기획자 PA QA 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55827939&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55827939&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/13(수)",
           "is_new": false
         }
@@ -1094,22 +1094,8 @@
           "platform": "saramin",
           "post_id": "55919918",
           "title": "[유명 글로벌 자동차 기업] 충전 프로토콜 벨리데이션 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55919918&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55919918&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "채용시",
-          "is_new": false
-        }
-      ]
-    },
-    {
-      "company_name": "제이엔케이소프트",
-      "company_raw": "(주)제이엔케이소프트",
-      "postings": [
-        {
-          "platform": "saramin",
-          "post_id": "55969435",
-          "title": "Java 스프링 프레임워크 고도화 사업",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55969435&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
-          "deadline": "~ 01/29(금)",
           "is_new": false
         }
       ]
@@ -1122,7 +1108,7 @@
           "platform": "saramin",
           "post_id": "55955812",
           "title": "AI 연구 및 서비스 개발",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55955812&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55955812&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/27(수)",
           "is_new": false
         },
@@ -1130,7 +1116,7 @@
           "platform": "saramin",
           "post_id": "55757822",
           "title": "AI 엔지니어-게임 에이전트(VLM)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757822&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757822&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "내일마감",
           "is_new": false
         },
@@ -1138,7 +1124,7 @@
           "platform": "saramin",
           "post_id": "55757807",
           "title": "AI 엔지니어-음성AI(TTS, ASR)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757807&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757807&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "내일마감",
           "is_new": false
         }
@@ -1152,7 +1138,7 @@
           "platform": "saramin",
           "post_id": "55953341",
           "title": "품질관리(생명보험)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55953341&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55953341&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/27(수)",
           "is_new": false
         },
@@ -1174,7 +1160,7 @@
           "platform": "saramin",
           "post_id": "55966292",
           "title": "AI 데이터 품질 검증 담당자(Data QA)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55966292&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55966292&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/29(금)",
           "is_new": false
         },
@@ -1196,7 +1182,7 @@
           "platform": "saramin",
           "post_id": "55965844",
           "title": "[(주)신티에스] 기획팀 DX-AX 및 업무혁신 경력사원 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55965844&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55965844&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/29(금)",
           "is_new": false
         },
@@ -1204,7 +1190,7 @@
           "platform": "saramin",
           "post_id": "55877383",
           "title": "[(주)신티에스] 본사 기획팀 ERP / DX 기획 담당자 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877383&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877383&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         }
@@ -1218,7 +1204,7 @@
           "platform": "saramin",
           "post_id": "55868965",
           "title": "하드웨어 QA 품질 엔지니어 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868965&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868965&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/16(토)",
           "is_new": false
         },
@@ -1240,7 +1226,7 @@
           "platform": "saramin",
           "post_id": "55954762",
           "title": "[펨트론] SWQA 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55954762&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55954762&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 02/27(토)",
           "is_new": false
         }
@@ -1254,7 +1240,7 @@
           "platform": "saramin",
           "post_id": "55925997",
           "title": "Robot Policy Deployment & Inference",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55925997&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55925997&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/26(화)",
           "is_new": false
         }
@@ -1268,7 +1254,7 @@
           "platform": "saramin",
           "post_id": "55926844",
           "title": "[노버스메이] PC-OFF 솔루션 기술지원 담당자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55926844&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55926844&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/23(토)",
           "is_new": false
         },
@@ -1290,7 +1276,7 @@
           "platform": "saramin",
           "post_id": "55955132",
           "title": "[경력] AI플랫폼 시스템 엔지니어(SE) 주니어 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55955132&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55955132&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/28(목)",
           "is_new": false
         },
@@ -1298,7 +1284,7 @@
           "platform": "saramin",
           "post_id": "55917326",
           "title": "[경력] AI플랫폼 시스템 엔지니어(SE) 시니어 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55917326&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55917326&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/10(일)",
           "is_new": false
         }
@@ -1312,7 +1298,7 @@
           "platform": "saramin",
           "post_id": "55954884",
           "title": "(App/Web) 테스트엔지니어 SQA 검증 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55954884&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55954884&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/08(금)",
           "is_new": false
         }
@@ -1326,7 +1312,7 @@
           "platform": "saramin",
           "post_id": "55953865",
           "title": "JAVA 개발 및 솔루션 기술 지원 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55953865&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55953865&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/28(목)",
           "is_new": false
         }
@@ -1340,7 +1326,7 @@
           "platform": "saramin",
           "post_id": "55952576",
           "title": "[엠서클] 웰체크 서비스 기획자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55952576&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55952576&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/07(목)",
           "is_new": false
         }
@@ -1354,7 +1340,7 @@
           "platform": "saramin",
           "post_id": "55949779",
           "title": "(주)테크빌 철도신호제어시스템 제작 및 설치 경력사원 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55949779&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55949779&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/28(목)",
           "is_new": false
         }
@@ -1368,7 +1354,7 @@
           "platform": "saramin",
           "post_id": "55902537",
           "title": "SK텔레콤 자회사 서비스에이스 경영전략본부 AI전략팀 정규직 사원모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55902537&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55902537&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/03(일)",
           "is_new": false
         }
@@ -1382,7 +1368,7 @@
           "platform": "saramin",
           "post_id": "55944955",
           "title": "정보보안 기술 담당자 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55944955&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55944955&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "채용시",
           "is_new": false
         },
@@ -1404,7 +1390,7 @@
           "platform": "saramin",
           "post_id": "55692776",
           "title": "[디스트릭트] 프론트엔드 엔지니어 (Web · App) 담당 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692776&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692776&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/26(화)",
           "is_new": false
         }
@@ -1418,7 +1404,7 @@
           "platform": "saramin",
           "post_id": "55920562",
           "title": "[재택근무 l 유망 스타트업] QA 매니저 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55920562&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55920562&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/08(금)",
           "is_new": false
         }
@@ -1432,7 +1418,7 @@
           "platform": "saramin",
           "post_id": "55881546",
           "title": "백엔드 개발자 (주니어)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881546&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881546&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/23(토)",
           "is_new": false
         },
@@ -1440,7 +1426,7 @@
           "platform": "saramin",
           "post_id": "55881554",
           "title": "백엔드 개발자 (시니어)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881554&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881554&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/23(토)",
           "is_new": false
         },
@@ -1478,7 +1464,7 @@
           "platform": "saramin",
           "post_id": "55934513",
           "title": "[코스피 상장 IT서비스 중견기업] 증권사 IT 품질관리(3~12년)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934513&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934513&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "오늘마감",
           "is_new": false
         }
@@ -1492,7 +1478,7 @@
           "platform": "saramin",
           "post_id": "55918296",
           "title": "Technical Architect 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55918296&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55918296&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/21(목)",
           "is_new": false
         }
@@ -1506,7 +1492,7 @@
           "platform": "saramin",
           "post_id": "55920522",
           "title": "QA 경력직 채용 (경력 3년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55920522&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55920522&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "채용시",
           "is_new": false
         },
@@ -1528,7 +1514,7 @@
           "platform": "saramin",
           "post_id": "55914682",
           "title": "[정규직] 웹프로그래머 신입 및 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55914682&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55914682&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/22(금)",
           "is_new": false
         }
@@ -1542,7 +1528,7 @@
           "platform": "saramin",
           "post_id": "55914380",
           "title": "QA 담당자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55914380&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55914380&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "채용시",
           "is_new": false
         }
@@ -1556,7 +1542,7 @@
           "platform": "saramin",
           "post_id": "55914189",
           "title": "Ai365 UI/UX 디자인 및 AI 품질 테스트 담당자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55914189&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55914189&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/22(금)",
           "is_new": false
         }
@@ -1570,7 +1556,7 @@
           "platform": "saramin",
           "post_id": "55912278",
           "title": "사이버보안테스트(산업제어기기,무선,의료기기제품 등)경력채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55912278&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55912278&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/22(금)",
           "is_new": false
         }
@@ -1584,7 +1570,7 @@
           "platform": "saramin",
           "post_id": "55907809",
           "title": "[AIDP] 비즈니스 애널리스트(BA) (5년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55907809&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55907809&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/21(목)",
           "is_new": false
         },
@@ -1592,7 +1578,7 @@
           "platform": "saramin",
           "post_id": "55785157",
           "title": "[AIDP] FDE(Forward Deployed Engineer) (2~10년)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55785157&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55785157&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "상시채용",
           "is_new": false
         },
@@ -1600,7 +1586,7 @@
           "platform": "saramin",
           "post_id": "55768720",
           "title": "[교육사업부] AX 교육 컨설턴트 (2~5년)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55768720&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55768720&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "상시채용",
           "is_new": false
         },
@@ -1608,7 +1594,7 @@
           "platform": "saramin",
           "post_id": "55756537",
           "title": "[교육사업부] AX 교육 컨설턴트 (5년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756537&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756537&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/06(수)",
           "is_new": false
         }
@@ -1622,7 +1608,7 @@
           "platform": "saramin",
           "post_id": "55905545",
           "title": "[와이온랩] 차량용 콕핏 SW 검증 및 테스트 자동화 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55905545&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55905545&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/21(목)",
           "is_new": false
         }
@@ -1636,7 +1622,7 @@
           "platform": "saramin",
           "post_id": "55897532",
           "title": "SSD Product Enablement 12년 이하",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55897532&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55897532&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/05(화)",
           "is_new": false
         }
@@ -1650,7 +1636,7 @@
           "platform": "saramin",
           "post_id": "55891756",
           "title": "테스트 프로세스·품질지표 수립 및 프로젝트 리더 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891756&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891756&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/04(월)",
           "is_new": false
         },
@@ -1658,7 +1644,7 @@
           "platform": "saramin",
           "post_id": "55891744",
           "title": "[와이즈와이어즈] 금융/이커머스 SW테스트엔지니어 경력직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891744&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891744&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/04(월)",
           "is_new": false
         },
@@ -1666,7 +1652,7 @@
           "platform": "saramin",
           "post_id": "55891736",
           "title": "[와이즈와이어즈]  AI 활용 QA 전문인력 경력직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891736&location=ts&searchType=search&paid_fl=n&search_uuid=7d5feb14-cc88-4520-9367-d6f3386df1b0",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891736&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/04(월)",
           "is_new": false
         },
@@ -1674,7 +1660,7 @@
           "platform": "saramin",
           "post_id": "55891727",
           "title": "[와이즈와이어즈]SW테스트엔지니어(SQA) 신입/경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891727&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891727&location=ts&searchType=search&paid_fl=n&search_uuid=04ec6d94-ee2c-47c4-a0eb-04ae113a87c7",
           "deadline": "~ 01/04(월)",
           "is_new": false
         }
@@ -1688,7 +1674,7 @@
           "platform": "saramin",
           "post_id": "55881478",
           "title": "클라우드 플랫폼 운영자 모집 -경력(모집분야 필독)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881478&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881478&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/08(금)",
           "is_new": false
         }
@@ -1702,7 +1688,7 @@
           "platform": "saramin",
           "post_id": "55879043",
           "title": "[초우량 반도체 기업] SSD Firmware Validation Engineer",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55879043&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55879043&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "내일마감",
           "is_new": false
         },
@@ -1710,7 +1696,7 @@
           "platform": "saramin",
           "post_id": "55879026",
           "title": "[초우량 반도체 기업] SSD Validation Engineer (성능 검증)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55879026&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55879026&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "내일마감",
           "is_new": false
         }
@@ -1724,7 +1710,7 @@
           "platform": "saramin",
           "post_id": "55877779",
           "title": "지능형 영상감시시스템 구축 기술인력 모집(AI 기술 경험 우대)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877779&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877779&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/17(일)",
           "is_new": false
         }
@@ -1738,7 +1724,7 @@
           "platform": "saramin",
           "post_id": "55877523",
           "title": "[강남구청/연봉협의]교육기관 웹서비스기획 경력직",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877523&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877523&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/17(일)",
           "is_new": false
         }
@@ -1752,7 +1738,7 @@
           "platform": "saramin",
           "post_id": "55848152",
           "title": "자율주행 시험 엔지니어(화성 근무)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55848152&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55848152&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/14(목)",
           "is_new": false
         },
@@ -1774,7 +1760,7 @@
           "platform": "saramin",
           "post_id": "55853673",
           "title": "QA 담당자 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55853673&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55853673&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/14(목)",
           "is_new": false
         },
@@ -1804,7 +1790,7 @@
           "platform": "saramin",
           "post_id": "55868949",
           "title": "[EA KOREA] FC Online Deployment Engineer 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868949&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868949&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         }
@@ -1818,7 +1804,7 @@
           "platform": "saramin",
           "post_id": "55865760",
           "title": "메이저 대기업 계열의 플랫폼 기업 AUTO QE(리더)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55865760&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55865760&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "오늘마감",
           "is_new": false
         }
@@ -1832,7 +1818,7 @@
           "platform": "saramin",
           "post_id": "55858951",
           "title": "[신규오픈] MMORPG 모바일게임 관제센터 운영관리자 MA6O",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55858951&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55858951&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/15(금)",
           "is_new": false
         }
@@ -1846,7 +1832,7 @@
           "platform": "saramin",
           "post_id": "55814175",
           "title": "(주)온타이드 DX팀(전산) 경력직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55814175&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55814175&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         }
@@ -1860,7 +1846,7 @@
           "platform": "saramin",
           "post_id": "55864282",
           "title": "Factory SW 양산 디버깅 엔지니어 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55864282&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55864282&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/16(토)",
           "is_new": false
         },
@@ -1868,7 +1854,7 @@
           "platform": "saramin",
           "post_id": "55912698",
           "title": "가전 품질관리(QC) 경력직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55912698&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55912698&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/31(일)",
           "is_new": false
         },
@@ -1876,7 +1862,7 @@
           "platform": "saramin",
           "post_id": "55941418",
           "title": "[성남] 의료 영상기기 SW검증원 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55941418&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55941418&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/27(수)",
           "is_new": false
         }
@@ -1890,7 +1876,7 @@
           "platform": "saramin",
           "post_id": "55860159",
           "title": "[ARKAiN] QA 엔지니어 채용(계약직)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55860159&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55860159&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         },
@@ -1912,7 +1898,7 @@
           "platform": "saramin",
           "post_id": "55594625",
           "title": "심장초음파 품질관리(소노그래퍼 QA) 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55594625&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55594625&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/16(토)",
           "is_new": false
         }
@@ -1926,7 +1912,7 @@
           "platform": "saramin",
           "post_id": "55846474",
           "title": "주식회사 벨로크 연구소 WEB/AI 개발자 충원(아이오브젝트팀)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846474&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55846474&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/14(목)",
           "is_new": false
         }
@@ -1940,7 +1926,7 @@
           "platform": "saramin",
           "post_id": "55566671",
           "title": "CRM 시스템 구축 컨설턴트 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55566671&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55566671&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/12(화)",
           "is_new": false
         },
@@ -1948,7 +1934,7 @@
           "platform": "saramin",
           "post_id": "55754344",
           "title": "AI Agent Engineer (M365 & Automation) 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754344&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754344&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/03(일)",
           "is_new": false
         },
@@ -1956,7 +1942,7 @@
           "platform": "saramin",
           "post_id": "55741596",
           "title": "Microsoft 365 서비스 개발 및 시스템 운영 전문가 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741596&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741596&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "내일마감",
           "is_new": false
         },
@@ -1964,7 +1950,7 @@
           "platform": "saramin",
           "post_id": "55741540",
           "title": "[9 Dots Consulting] ERP 물류 컨설턴트 유경험자 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741540&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741540&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "내일마감",
           "is_new": false
         }
@@ -1978,7 +1964,7 @@
           "platform": "saramin",
           "post_id": "55841972",
           "title": "[클라우드네트웍스] AI 솔루션 엔지니어 모집 (경력)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55841972&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55841972&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/14(목)",
           "is_new": false
         }
@@ -1992,7 +1978,7 @@
           "platform": "saramin",
           "post_id": "55528791",
           "title": "bizbee ERP 회계인사 물류 구축  컨설턴트 모집 (신입, 경력)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55528791&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55528791&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/09(토)",
           "is_new": false
         }
@@ -2006,7 +1992,7 @@
           "platform": "saramin",
           "post_id": "55700408",
           "title": "(주)유런테크 기술지원 및 테스트·검증 엔지니어 경력 채용 공고입니다",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55700408&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55700408&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         }
@@ -2020,7 +2006,7 @@
           "platform": "saramin",
           "post_id": "55805276",
           "title": "[제노레이] FLEXLAB AI팀 / QA팀 정규직 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55805276&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55805276&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 02/09(화)",
           "is_new": false
         },
@@ -2042,7 +2028,7 @@
           "platform": "saramin",
           "post_id": "55797558",
           "title": "[핀다] QA 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797558&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797558&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/09(토)",
           "is_new": false
         },
@@ -2080,7 +2066,7 @@
           "platform": "saramin",
           "post_id": "55740438",
           "title": "[이투마스] 2026년 분야별 하반기 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55740438&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55740438&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "오늘마감",
           "is_new": false
         }
@@ -2094,7 +2080,7 @@
           "platform": "saramin",
           "post_id": "55821120",
           "title": "[지비소프트] QA엔지니어(경력) 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55821120&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55821120&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/10(일)",
           "is_new": false
         }
@@ -2108,7 +2094,7 @@
           "platform": "saramin",
           "post_id": "55820882",
           "title": "[첫차]와 함께 할 프로덕트 매니저(PM)를 찾습니다.",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55820882&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55820882&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 02/07(일)",
           "is_new": false
         }
@@ -2122,7 +2108,7 @@
           "platform": "saramin",
           "post_id": "55817885",
           "title": "[신입/경력] 원자력발전소 임베디드 C 소프트웨어 검증",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55817885&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55817885&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/10(일)",
           "is_new": false
         }
@@ -2136,7 +2122,7 @@
           "platform": "saramin",
           "post_id": "55504992",
           "title": "[효림그룹] 효림엑스이 연구직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55504992&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55504992&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "상시채용",
           "is_new": false
         }
@@ -2150,7 +2136,7 @@
           "platform": "saramin",
           "post_id": "55783606",
           "title": "[자이닉스] 대학 교육 플랫폼 서비스 기획·PM",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783606&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783606&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/07(목)",
           "is_new": false
         }
@@ -2164,7 +2150,7 @@
           "platform": "saramin",
           "post_id": "55781720",
           "title": "MSI KOREA - 컴퓨터 부품 FAE/RMA 담당자",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781720&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781720&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 02/06(토)",
           "is_new": false
         }
@@ -2178,7 +2164,7 @@
           "platform": "saramin",
           "post_id": "55453931",
           "title": "Android / Wearable QA 및 테스트 엔지니어 (재택근무)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55453931&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55453931&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         },
@@ -2200,7 +2186,7 @@
           "platform": "saramin",
           "post_id": "55756033",
           "title": "QA담당자 경력(3년-8년) 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756033&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756033&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/03(일)",
           "is_new": false
         },
@@ -2222,7 +2208,7 @@
           "platform": "saramin",
           "post_id": "55746125",
           "title": "의료기기 QRC Specialist(2년 기간제 계약직)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55746125&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55746125&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 02/01(월)",
           "is_new": false
         }
@@ -2236,30 +2222,8 @@
           "platform": "saramin",
           "post_id": "55741168",
           "title": "[삼성물산 주식회사] 웰니스 플랫폼 현장 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741168&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741168&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "내일마감",
-          "is_new": false
-        }
-      ]
-    },
-    {
-      "company_name": "티벨",
-      "company_raw": "(주)티벨",
-      "postings": [
-        {
-          "platform": "saramin",
-          "post_id": "55553719",
-          "title": "[경력] (주)티벨 SW 테스터 경력직 우대 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55553719&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
-          "deadline": "~ 01/11(월)",
-          "is_new": false
-        },
-        {
-          "platform": "jobkorea",
-          "post_id": "50550440",
-          "title": "[경력] 안드로이드 및 IOS 컨텐츠 QA 엔지니어 모집",
-          "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50550440?rPageCode=SL&logpath=21&sn=6&sc=611",
-          "deadline": "~02/11(목)",
           "is_new": false
         }
       ]
@@ -2272,7 +2236,7 @@
           "platform": "saramin",
           "post_id": "55679007",
           "title": "[경력사원] PCB CAM S/W 테스터 정규직 모집합니다",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55679007&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55679007&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         }
@@ -2286,7 +2250,7 @@
           "platform": "saramin",
           "post_id": "55657068",
           "title": "(주)JWC네트웍스 AI연구소 제품개발 테스트/연구지원 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657068&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657068&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "상시채용",
           "is_new": false
         }
@@ -2300,7 +2264,7 @@
           "platform": "saramin",
           "post_id": "55649532",
           "title": "AI 학습데이터 매니저 - 해양 Radar 가공 검수/운영",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649532&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649532&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         },
@@ -2308,7 +2272,7 @@
           "platform": "saramin",
           "post_id": "55649529",
           "title": "AI 학습데이터 매니저 - Camera 가공 검수/운영",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649529&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649529&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         }
@@ -2322,7 +2286,7 @@
           "platform": "saramin",
           "post_id": "55540745",
           "title": "(주)한국기업보안 솔루션 및 웹서비스 QA 경력 채용 공고입니다",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55540745&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55540745&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/10(일)",
           "is_new": false
         },
@@ -2344,7 +2308,7 @@
           "platform": "saramin",
           "post_id": "55451814",
           "title": "SW QA Engineer (IVI / Infotainment 시스템 검증)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55451814&location=ts&searchType=search&paid_fl=n&search_uuid=c90675ec-3482-4850-a9c6-29bd15dd5e7c",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55451814&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "채용시",
           "is_new": false
         }
@@ -2358,7 +2322,7 @@
           "platform": "saramin",
           "post_id": "55971886",
           "title": "2027년 스페클립스(주) 신입 및 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971886&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971886&location=ts&searchType=search&paid_fl=n&search_uuid=3f2a5064-bea9-4933-8f19-b2312941d5e2",
           "deadline": "~ 01/31(일)",
           "is_new": false
         }
@@ -2372,7 +2336,7 @@
           "platform": "saramin",
           "post_id": "55889043",
           "title": "2027년 상반기 신입/경력 채용공고",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55889043&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55889043&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/20(수)",
           "is_new": false
         }
@@ -2386,7 +2350,7 @@
           "platform": "saramin",
           "post_id": "55944296",
           "title": "[GST] 제조·품질 부문 정규직 및 계약직 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55944296&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55944296&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/06(수)",
           "is_new": false
         }
@@ -2400,7 +2364,7 @@
           "platform": "saramin",
           "post_id": "55943397",
           "title": "재무리스크 시스템 개발자 (계약직)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55943397&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55943397&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/12(화)",
           "is_new": false
         },
@@ -2408,7 +2372,7 @@
           "platform": "saramin",
           "post_id": "55943217",
           "title": "계정계 QA 담당자 (계약직)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55943217&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55943217&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/06(수)",
           "is_new": false
         },
@@ -2430,7 +2394,7 @@
           "platform": "saramin",
           "post_id": "55840586",
           "title": "2027년 ㈜플렉스시스템 부문별 인재 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840586&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840586&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/13(수)",
           "is_new": false
         }
@@ -2444,7 +2408,7 @@
           "platform": "saramin",
           "post_id": "55917003",
           "title": "각 부문별 채용(구매,사업개발,사업지원,기계,펌웨어,고객지원,해외영업)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55917003&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55917003&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/17(일)",
           "is_new": false
         }
@@ -2458,7 +2422,7 @@
           "platform": "saramin",
           "post_id": "55943865",
           "title": "[OPCsoft] 기술지원부 정규직 신입사원 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55943865&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55943865&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/04(월)",
           "is_new": false
         }
@@ -2472,7 +2436,7 @@
           "platform": "saramin",
           "post_id": "55974224",
           "title": "SoC Verification Engineer",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974224&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55974224&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/29(금)",
           "is_new": false
         },
@@ -2487,20 +2451,6 @@
       ]
     },
     {
-      "company_name": "슈프리마",
-      "company_raw": "(주)슈프리마",
-      "postings": [
-        {
-          "platform": "saramin",
-          "post_id": "55924881",
-          "title": "[슈프리마그룹] 2026년 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55924881&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
-          "deadline": "~ 01/06(수)",
-          "is_new": false
-        }
-      ]
-    },
-    {
       "company_name": "유엔에이엔지니어링",
       "company_raw": "(주)유엔에이엔지니어링",
       "postings": [
@@ -2508,8 +2458,36 @@
           "platform": "saramin",
           "post_id": "55597754",
           "title": "신입 및 경력직원 채용공고",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55597754&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55597754&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/16(토)",
+          "is_new": false
+        }
+      ]
+    },
+    {
+      "company_name": "제이엔케이소프트",
+      "company_raw": "(주)제이엔케이소프트",
+      "postings": [
+        {
+          "platform": "saramin",
+          "post_id": "55969435",
+          "title": "Java 스프링 프레임워크 고도화 사업",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55969435&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
+          "deadline": "~ 01/29(금)",
+          "is_new": false
+        }
+      ]
+    },
+    {
+      "company_name": "슈프리마",
+      "company_raw": "(주)슈프리마",
+      "postings": [
+        {
+          "platform": "saramin",
+          "post_id": "55924881",
+          "title": "[슈프리마그룹] 2026년 경력 채용",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55924881&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
+          "deadline": "~ 01/06(수)",
           "is_new": false
         }
       ]
@@ -2522,7 +2500,7 @@
           "platform": "saramin",
           "post_id": "55848142",
           "title": "개발 가능한 QA 엔지니어 (초중급 2명-AI, Python, C# 또는 C++)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55848142&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55848142&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "채용시",
           "is_new": false
         },
@@ -2544,7 +2522,7 @@
           "platform": "saramin",
           "post_id": "55938343",
           "title": "[대기업 계열사] IT전문회사 / IT 품질관리(대리~과장급)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55938343&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55938343&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/12(화)",
           "is_new": false
         }
@@ -2558,7 +2536,7 @@
           "platform": "saramin",
           "post_id": "55892403",
           "title": "[초이스테크코리아] 제품 QA Engineer 채용 (경력 5년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55892403&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55892403&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/20(수)",
           "is_new": false
         },
@@ -2580,7 +2558,7 @@
           "platform": "saramin",
           "post_id": "55939351",
           "title": "소프트웨어 QA 엔지니어 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55939351&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55939351&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 02/26(금)",
           "is_new": false
         }
@@ -2594,7 +2572,7 @@
           "platform": "saramin",
           "post_id": "55903997",
           "title": "IOT 전장설계/개발 실무 경력자[판교]",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55903997&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55903997&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/20(수)",
           "is_new": false
         }
@@ -2608,7 +2586,7 @@
           "platform": "saramin",
           "post_id": "55917064",
           "title": "[SWM] 자율주행 AI 연구개발 인재 채용(경력·신입)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55917064&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55917064&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 02/21(일)",
           "is_new": false
         },
@@ -2616,7 +2594,7 @@
           "platform": "saramin",
           "post_id": "55772421",
           "title": "[SWM] 차량 텔레매틱스 SW 개발 경력직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55772421&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55772421&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "상시채용",
           "is_new": false
         }
@@ -2630,7 +2608,7 @@
           "platform": "saramin",
           "post_id": "55834337",
           "title": "[SST] 통신 Protocol 검증 및 분석 엔지니어 채용(신입)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55834337&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55834337&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/13(수)",
           "is_new": false
         },
@@ -2652,7 +2630,7 @@
           "platform": "saramin",
           "post_id": "55828842",
           "title": "QA Engineer 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55828842&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55828842&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 02/12(금)",
           "is_new": false
         },
@@ -2674,7 +2652,7 @@
           "platform": "saramin",
           "post_id": "55660443",
           "title": "[지엠티] 해상풍력·해양에너지 사업 분야 신입 및 경력 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55660443&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55660443&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/23(토)",
           "is_new": false
         }
@@ -2688,7 +2666,7 @@
           "platform": "saramin",
           "post_id": "55907677",
           "title": "서비스 운영 및 고객지원 담당자 신입/경력(3년이하)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55907677&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55907677&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/21(목)",
           "is_new": false
         }
@@ -2702,7 +2680,7 @@
           "platform": "saramin",
           "post_id": "55677836",
           "title": "연구부문(H/W설계,광학설계,RF설계),생산부문(생산팀,구미연구소),품질보증팀,인사총무팀 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55677836&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55677836&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/29(금)",
           "is_new": false
         }
@@ -2716,7 +2694,7 @@
           "platform": "saramin",
           "post_id": "55880885",
           "title": "안테나측청 (경력16~20년/평택연구소)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880885&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880885&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/18(월)",
           "is_new": false
         },
@@ -2724,7 +2702,7 @@
           "platform": "saramin",
           "post_id": "55880878",
           "title": "안테나측청 (경력11~15년/평택연구소)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880878&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880878&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/18(월)",
           "is_new": false
         },
@@ -2732,7 +2710,7 @@
           "platform": "saramin",
           "post_id": "55880890",
           "title": "안테나측청 (경력6~10년/평택연구소)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880890&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880890&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/18(월)",
           "is_new": false
         },
@@ -2740,7 +2718,7 @@
           "platform": "saramin",
           "post_id": "55880902",
           "title": "안테나측청 (경력1~5년/평택연구소)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880902&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880902&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/18(월)",
           "is_new": false
         },
@@ -2786,7 +2764,7 @@
           "platform": "saramin",
           "post_id": "55897420",
           "title": "[기획팀] 요구사항 분석을 통한 프로젝트 진행 및 유지보수",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55897420&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55897420&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/20(수)",
           "is_new": false
         },
@@ -2808,7 +2786,7 @@
           "platform": "saramin",
           "post_id": "55889331",
           "title": "(판교) 게임 개발관리 / 게임 마케팅 및 서비스 운영 담당자",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55889331&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55889331&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/20(수)",
           "is_new": false
         },
@@ -2830,7 +2808,7 @@
           "platform": "saramin",
           "post_id": "55877465",
           "title": "Application Engineer 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877465&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877465&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/17(일)",
           "is_new": false
         }
@@ -2844,7 +2822,7 @@
           "platform": "saramin",
           "post_id": "55848243",
           "title": "회로설계/QA/CS/어플리케이션/소프트웨어영업 부문별 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55848243&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55848243&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/17(일)",
           "is_new": false
         }
@@ -2858,7 +2836,7 @@
           "platform": "saramin",
           "post_id": "55870597",
           "title": "QA 엔지니어 채용 - AI 도구 실무 활용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870597&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870597&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "상시채용",
           "is_new": false
         },
@@ -2866,7 +2844,7 @@
           "platform": "saramin",
           "post_id": "55870503",
           "title": "Java 웹 애플리케이션 개발자 채용 - AI 도구 실무 활용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870503&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870503&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "상시채용",
           "is_new": false
         }
@@ -2880,7 +2858,7 @@
           "platform": "saramin",
           "post_id": "55868842",
           "title": "[판교/게임] 모바일게임 QA 주니어 정규직 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868842&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868842&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/16(토)",
           "is_new": false
         },
@@ -2902,7 +2880,7 @@
           "platform": "saramin",
           "post_id": "55769361",
           "title": "[영풍그룹] ㈜인터플렉스 베트남(신공장 증설) 엔지니어 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769361&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769361&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/07(목)",
           "is_new": false
         }
@@ -2916,7 +2894,7 @@
           "platform": "saramin",
           "post_id": "55843672",
           "title": "메디칼파크 서비스 엔지니어 담당자  채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55843672&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55843672&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/14(목)",
           "is_new": false
         }
@@ -2930,7 +2908,7 @@
           "platform": "saramin",
           "post_id": "55841455",
           "title": "[코스닥상장사] 원텍(주)  Firmware 엔지니어 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55841455&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55841455&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/14(목)",
           "is_new": false
         }
@@ -2944,7 +2922,7 @@
           "platform": "saramin",
           "post_id": "55837286",
           "title": "[성남/코맥스 협력업체] 월패드 SW 검증엔지니어 (경력1년/신입)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55837286&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55837286&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/13(수)",
           "is_new": false
         }
@@ -2958,7 +2936,7 @@
           "platform": "saramin",
           "post_id": "55529095",
           "title": "[코웨이 자회사]비렉스테크 품질관리 팀원 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55529095&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55529095&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "상시채용",
           "is_new": false
         }
@@ -2972,7 +2950,7 @@
           "platform": "saramin",
           "post_id": "55566344",
           "title": "전기/전자 -설계 및 개발 (실험실 환경 자동화) 직원 모집",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55566344&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55566344&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "채용시",
           "is_new": false
         }
@@ -2986,7 +2964,7 @@
           "platform": "saramin",
           "post_id": "55794444",
           "title": "기술지원, S/W, 솔루션 정규직 채용(신입/경력)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55794444&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55794444&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 02/07(일)",
           "is_new": false
         }
@@ -3000,7 +2978,7 @@
           "platform": "saramin",
           "post_id": "55759182",
           "title": "[LINE PLUS] Senior Platform Server QA Engineer",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759182&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759182&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "상시채용",
           "is_new": false
         },
@@ -3022,7 +3000,7 @@
           "platform": "saramin",
           "post_id": "55756631",
           "title": "[의왕] SW 테스트 엔지니어 (QA) 경력 채용(5년 이상)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756631&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756631&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/08(금)",
           "is_new": false
         },
@@ -3052,7 +3030,7 @@
           "platform": "saramin",
           "post_id": "55756365",
           "title": "[이커머스플랫폼] QA 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756365&location=ts&searchType=search&paid_fl=n&search_uuid=8b6deef5-c60d-4dbd-bc02-828be85c416d",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756365&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "~ 01/03(일)",
           "is_new": false
         },
@@ -3074,7 +3052,7 @@
           "platform": "saramin",
           "post_id": "55677332",
           "title": "[경력] 산업용 제어시스템 사이버 보안 인증/평가 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55677332&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55677332&location=ts&searchType=search&paid_fl=n&search_uuid=a2916ddd-bae5-4de9-b722-13027ff921e1",
           "deadline": "채용시",
           "is_new": false
         },
@@ -3082,7 +3060,7 @@
           "platform": "saramin",
           "post_id": "55457026",
           "title": "[신입] 산업용 제어 시스템 사이버 보안 시험/분석 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55457026&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55457026&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "채용시",
           "is_new": false
         }
@@ -3096,7 +3074,7 @@
           "platform": "saramin",
           "post_id": "55667169",
           "title": "Datadog 엔지니어",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667169&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667169&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "채용시",
           "is_new": false
         }
@@ -3110,9 +3088,9 @@
           "platform": "saramin",
           "post_id": "55972656",
           "title": "[구로/IT·AI 전문기업] Product Lead(팀장급) 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972656&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55972656&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "~ 01/31(일)",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -3124,7 +3102,7 @@
           "platform": "saramin",
           "post_id": "55953737",
           "title": "(주)스트롱홀드테크놀로지 품질운영팀(QA) 채용공고",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55953737&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55953737&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "~ 01/28(목)",
           "is_new": false
         }
@@ -3138,7 +3116,7 @@
           "platform": "saramin",
           "post_id": "55925739",
           "title": "QC 및 A/S",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55925739&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55925739&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "~ 01/23(토)",
           "is_new": false
         }
@@ -3152,7 +3130,7 @@
           "platform": "saramin",
           "post_id": "55971261",
           "title": "QA Engineer (경력 3~6년)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971261&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971261&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "~ 01/29(금)",
           "is_new": false
         },
@@ -3160,16 +3138,8 @@
           "platform": "saramin",
           "post_id": "55971295",
           "title": "QA Engineer (경력 7~10년)",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971295&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55971295&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "~ 01/29(금)",
-          "is_new": false
-        },
-        {
-          "platform": "jumpit",
-          "post_id": "55971261",
-          "title": "QA Engineer (경력 3~6년)",
-          "link": "https://www.jumpit.co.kr/position/55971261",
-          "deadline": "2027-01-29",
           "is_new": false
         },
         {
@@ -3177,6 +3147,14 @@
           "post_id": "55971295",
           "title": "QA Engineer (경력 7~10년)",
           "link": "https://www.jumpit.co.kr/position/55971295",
+          "deadline": "2027-01-29",
+          "is_new": false
+        },
+        {
+          "platform": "jumpit",
+          "post_id": "55971261",
+          "title": "QA Engineer (경력 3~6년)",
+          "link": "https://www.jumpit.co.kr/position/55971261",
           "deadline": "2027-01-29",
           "is_new": false
         },
@@ -3198,7 +3176,7 @@
           "platform": "saramin",
           "post_id": "55728137",
           "title": "Data Engineer 경력 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728137&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728137&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "오늘마감",
           "is_new": false
         }
@@ -3212,8 +3190,38 @@
           "platform": "saramin",
           "post_id": "55741346",
           "title": "[정우신약] 제약 핵심 인재 / DI(데이터완전성) 사원 채용",
-          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741346&location=ts&searchType=search&paid_fl=n&search_uuid=56190bd4-1342-4a40-918a-9f411623552f",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55741346&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
           "deadline": "~ 02/01(월)",
+          "is_new": false
+        }
+      ]
+    },
+    {
+      "company_name": "티벨",
+      "company_raw": "(주)티벨",
+      "postings": [
+        {
+          "platform": "saramin",
+          "post_id": "55978231",
+          "title": "[여의도] 티벨 증권업무 QA테스터 초급/중급",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55978231&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
+          "deadline": "~ 01/31(일)",
+          "is_new": true
+        },
+        {
+          "platform": "saramin",
+          "post_id": "55553719",
+          "title": "[경력] (주)티벨 SW 테스터 경력직 우대 채용",
+          "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55553719&location=ts&searchType=search&paid_fl=n&search_uuid=16391879-bcd7-4c66-a1c8-06283bd3cbd7",
+          "deadline": "~ 01/11(월)",
+          "is_new": false
+        },
+        {
+          "platform": "jobkorea",
+          "post_id": "50550440",
+          "title": "[경력] 안드로이드 및 IOS 컨텐츠 QA 엔지니어 모집",
+          "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50550440?rPageCode=SL&logpath=21&sn=6&sc=611",
+          "deadline": "~02/11(목)",
           "is_new": false
         }
       ]
@@ -5249,6 +5257,20 @@
       ]
     },
     {
+      "company_name": "토스씨엑스",
+      "company_raw": "토스씨엑스㈜",
+      "postings": [
+        {
+          "platform": "jobkorea",
+          "post_id": "121011916",
+          "title": "[토스씨엑스] FDS Manager (뱅크) 채용 중",
+          "link": "https://www.albamon.com/jobs/detail/121011916?sc=612",
+          "deadline": "~01/07(목)",
+          "is_new": true
+        }
+      ]
+    },
+    {
       "company_name": "LG유플러스",
       "company_raw": "LG유플러스",
       "postings": [
@@ -5706,7 +5728,7 @@
           "title": "[FADU] SSD Project Qual Manager",
           "link": "https://career.rememberapp.co.kr/job/posting/363885",
           "deadline": "2027-01-31",
-          "is_new": true
+          "is_new": false
         },
         {
           "platform": "remember",
@@ -5714,7 +5736,7 @@
           "title": "[FADU] SSD Validation Engineer",
           "link": "https://career.rememberapp.co.kr/job/posting/363886",
           "deadline": "2027-01-31",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
