@@ -1,3 +1,13 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "saramin",
+      "post_id": "55970784",
+      "company_raw": "(주)씨어스",
+      "company_clean": "씨어스",
+      "title": "Data Engineer 경력 채용",
+      "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55970784&location=ts&searchType=search&paid_fl=n&search_uuid=a8a89b04-574e-4fd3-bf26-cafc57206fdd",
+      "deadline": "~ 01/31(일)"
+    }
+  ]
 }
