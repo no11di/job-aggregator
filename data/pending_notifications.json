@@ -1,3 +1,13 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "platform": "jobkorea",
+      "post_id": "50629335",
+      "company_raw": "㈜조인아이티",
+      "company_clean": "㈜조인아이티",
+      "title": "Neo차세대/인덕원/즉시-4개월(연장가능성)/중급,품질Admin,엑셀필수등 참조",
+      "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50629335?rPageCode=SL&logpath=21&sn=6&sc=611",
+      "deadline": "~02/02(화)"
+    }
+  ]
 }
